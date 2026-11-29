@@ -24,7 +24,7 @@
   <div class="pagehead">
     <p class="kicker">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 20 November 2026</p>
+    <p class="updated">Last updated: 28 November 2026</p>
     <p class="intro">QIZU holds the quiz sets you build and how you are doing
     with them. This page describes exactly what is stored, where, and how to
     remove it.</p>
@@ -69,17 +69,20 @@
     agent of requests for sign-in security and in function logs.</p>
 
     <p>Two kinds of content are fetched from static web servers rather than
-    Firebase: ready-made word lists from qizu.net (served by GitHub Pages) and,
-    with QIZU+, card audio from audio.qizu.net (served by Cloudflare). Like any
-    web server, they record the IP address and user agent of each request in
-    their logs. A request names only the list or the audio file being fetched
-    — audio files are identified by an opaque code, and your own cards are never
-    sent to either server.</p>
+    Firebase: ready-made word lists from qizu.net (served by GitHub Pages) and
+    card audio from audio.qizu.net (served by Cloudflare). The app downloads a
+    card's audio while you practise, whether or not you have QIZU+, which is
+    needed only to play it. Like any web server, they record the IP address and
+    user agent of each request in their logs. A request names only the list or
+    the audio file being fetched — audio files are identified by an opaque
+    code, and your own cards are never sent to either server.</p>
 
     <p>If you report a problem with a card from within the app, the report you
-    choose to send contains that card's text, the answer you typed, the kind of
-    problem and your optional note, and is stored in Firestore with your account
-    so we can fix the content. Reports are deleted together with your account.</p>
+    choose to send contains that card's text and the name of the set it is in,
+    the answer you typed and how it was graded, the kind of problem, your
+    optional note, and the app's version and platform. It is stored in
+    Firestore with your account so we can fix the content. Reports are deleted
+    together with your account.</p>
 
     <h2>Cookies and tracking</h2>
     <p>QIZU does not use cookies, advertising identifiers, analytics, or any
@@ -104,19 +107,23 @@
     subscription's status, when the current period ends, and when Apple last
     confirmed it. When you buy while signed in, the app gives Apple an
     identifier derived from your QIZU account ID, so that Apple's records of
-    the purchase name the account it belongs to, and Apple tells our server
-    about renewals, cancellations and refunds. You can also subscribe on
-    iPhone without signing in: QIZU+ then works on that iPhone only, and
-    nothing about the purchase reaches our server until you sign in, when it
-    is recorded with your account as described above.</p>
+    the purchase name the account it belongs to. Apple tells our server
+    directly about every purchase, renewal, cancellation and refund. You can
+    also subscribe on iPhone without signing in: QIZU+ then works on that
+    iPhone only. Apple still tells our server about the purchase, which keeps
+    a record of it (its transaction ID, plan, status, purchase date and
+    period end) that names no account and holds no name or email address.
+    When you sign in, the record is linked to your account as described
+    above.</p>
 
     <p>This lets QIZU+ follow your account to your other devices, and makes
     sure one subscription unlocks one account. The server checks again with
     Google Play or Apple from time to time — for example when a period ends —
     so that a renewal, a cancellation or a refund reaches all your devices.
-    These records are deleted together with your account; the subscription
-    itself stays with Google Play or the App Store, so cancel it there if you
-    no longer want it.</p>
+    These records are deleted together with your account. A record that names
+    no account, from an iPhone purchase made without signing in, is kept: no
+    account's deletion reaches it. The subscription itself stays with Google
+    Play or the App Store, so cancel it there if you no longer want it.</p>
 
     <h2>Data sharing</h2>
     <p>We do not share your personal data with any third parties other than
@@ -133,8 +140,12 @@
     <strong>Settings &rarr; Delete account</strong> is available there too and
     removes the data and the anonymous identifier itself from our servers
     (<strong>Delete all data</strong> removes the data but keeps the
-    identifier). Uninstalling the app without doing so leaves the data stored
-    but permanently inaccessible to anyone, including you.</p>
+    identifier). On Android, uninstalling the app without doing so leaves the
+    data stored but permanently inaccessible to anyone, including you. On
+    iPhone, iOS keeps QIZU's sign-in in the iPhone's keychain, which outlives
+    the app, so reinstalling QIZU on that iPhone continues the same account,
+    a guest account included; delete the account in the app first if you
+    want the data gone.</p>
 
     <h2>User groups</h2>
     <p>All user groups are treated equally. We do not apply different rules or
