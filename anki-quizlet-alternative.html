@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anki and Quizlet alternative: flashcards you type &middot; QIZU</title>
+  <meta name="description" content="QIZU, Anki and Quizlet compared: who marks the answer, what happens after a week off, what is free, and where Anki and Quizlet are the better choice." />
+  <meta name="theme-color" content="#00796B" />
+  <link rel="canonical" href="https://qizu.net/anki-quizlet-alternative.html" />
+  <meta property="og:title" content="An Anki and Quizlet alternative where you type the answer" />
+  <meta property="og:description" content="QIZU, Anki and Quizlet compared, including where Anki and Quizlet are the better choice." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://qizu.net/anki-quizlet-alternative.html" />
+  <meta property="og:image" content="https://qizu.net/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="legal.css" />
+  <style>
+    /* Page-only additions to legal.css: the comparison table, the three-way
+       pick and the store button. Same tokens, no shadows (SPEC §9). */
+    .card h2{font-size:clamp(1.2rem,2.6vw,1.45rem);font-weight:800;letter-spacing:-.01em}
+    .card h3{font-size:1rem;font-weight:800;margin-top:1.5em}
+    .card table a,.card .src a{overflow-wrap:anywhere}
+
+    .pick{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:1.1em}
+    .card .pick{padding-left:0;max-width:none}
+    .card .pick li{margin:0;border:1.5px solid var(--outline-variant);border-radius:var(--r-tile);padding:16px}
+    .pick b{display:block;color:var(--ink);font-weight:800}
+    .pick .me{background:var(--mint-container)}
+    .pick .me,.pick .me b{color:var(--on-teal-container)}
+
+    .cmp{width:100%;border-collapse:collapse;margin-top:1.1em;font-size:.92rem;line-height:1.5}
+    .cmp th,.cmp td{text-align:left;vertical-align:top;padding:.7em .9em .7em 0;border-top:1px solid var(--outline-variant)}
+    .cmp thead th{border-top:0;font-weight:800;color:var(--ink)}
+    .cmp tbody th{width:19%;font-weight:700;color:var(--ink)}
+    .cmp td{width:27%;color:var(--ink-variant)}
+    .cmp td:last-child{padding-right:0}
+
+    .play{display:inline-block;margin-top:1.2em;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.02em;padding:.9em 1.5em;border-radius:999px}
+    .play:hover{background:var(--on-teal-container)}
+    .card .src{font-size:.875rem}
+
+    @media (max-width:640px){
+      .pick{grid-template-columns:1fr}
+      /* One block per question, each answer labelled with its app. */
+      .cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+      .cmp,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto}
+      .cmp tr{border-top:1px solid var(--outline-variant);padding-block:.9em}
+      .cmp tbody tr:first-child{border-top:0;padding-top:0}
+      .cmp tbody th,.cmp td{width:auto;border-top:0;padding:.2em 0}
+      .cmp td::before{content:attr(data-app) ": ";font-weight:800;color:var(--ink)}
+    }
+  </style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="home" href="index.html">
+    <img src="img/qizu-mark.png" alt="" width="48" height="48" />
+    <span class="name">QIZU</span>
+  </a>
+  <a class="toplink" href="https://play.google.com/store/apps/details?id=io.a51.qizu">Google&nbsp;Play</a>
+</header>
+
+<main class="wrap">
+
+  <div class="pagehead">
+    <p class="kicker">Comparison</p>
+    <h1>An Anki and Quizlet alternative where you type the answer</h1>
+    <p class="updated">Checked on 11 December 2026</p>
+    <p class="intro">We make QIZU, so read this with that in mind. Anki and
+    Quizlet are good at things QIZU doesn’t do, and this page says which. The
+    sources are at the end.</p>
+  </div>
+
+  <section class="card">
+    <h2>Which one fits you</h2>
+    <ul class="pick">
+      <li><b>Anki</b>You want the best timing for every review, you study for
+        years, and you don’t mind setting things up.</li>
+      <li><b>Quizlet</b>Your class already uses it, or somebody has already
+        made the set you need.</li>
+      <li class="me"><b>QIZU</b>You want to type the answer, have the app mark
+        it, and never come back to a pile of overdue cards.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>If you’re coming from Anki</h2>
+
+    <h3>The pile after a break</h3>
+    <p>Anki gives every card a due date. Stop for a few weeks and the dates keep
+    passing: one user on Anki’s forum took four weeks off and came back to 1,700
+    due cards. Anki’s answer is honest and correct. You can’t pause the
+    scheduler, because you can’t pause forgetting.</p>
+    <p>QIZU has no due dates. Every card has a weight, and the next card is drawn
+    by weight:</p>
+    <p><code>1 + 8 &times; failure&nbsp;rate + 4 &times; novelty</code></p>
+    <p>Cards you miss and cards you have barely seen come up more often. Cards you
+    know come up less, but never stop. After a break, nothing is waiting. You
+    open the app and draw a card.</p>
+    <p>You pay for that. QIZU doesn’t work out when you’re about to forget a
+    card, and Anki does. If you review every day for years, Anki’s scheduler will
+    use your time better.</p>
+
+    <h3>Marking your own answers</h3>
+    <p>In Anki you turn the card over and choose Again, Hard, Good or Easy. Anki can
+    also show a text box and compare what you typed with the answer, but the
+    manual says it plainly: how well you remembered is still up to you. There is
+    an add-on for the desktop version that rates typed answers.</p>
+    <p>In QIZU the app marks the answer. Capitals, extra spaces and Pinyin tone
+    marks don’t count against you, a real spelling mistake does. If the app is
+    wrong, one tap on <em>Count as correct</em> fixes it.</p>
+  </section>
+
+  <section class="card">
+    <h2>If you’re coming from Quizlet</h2>
+
+    <h3>Typing has a limit on the free plan</h3>
+    <p>Quizlet can mark typed answers too. Its old Write mode is now part of Learn,
+    and without a subscription Learn stops after a limited number of rounds per
+    set. Quizlet Plus includes 20 rounds of Learn a month. Only the dearer Plus
+    Unlimited has no limit.</p>
+    <p>In QIZU typing has no limit at any tier. The free tier limits how many sets
+    and cards you keep, not how often you practise them.</p>
+
+    <h3>Ads</h3>
+    <p>Quizlet’s free version shows ads. QIZU has none, free or paid.</p>
+  </section>
+
+  <section class="card">
+    <h2>Side by side</h2>
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col"><span aria-hidden="true">&nbsp;</span></th><th scope="col">QIZU</th><th scope="col">Anki</th><th scope="col">Quizlet</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Who marks the answer</th>
+          <td data-app="QIZU">The app, for typing and multiple choice. You, in Self-check.</td>
+          <td data-app="Anki">You. With a type-in box, you see the differences first.</td>
+          <td data-app="Quizlet">The app in Learn and Test. You, in Flashcards.</td>
+        </tr>
+        <tr>
+          <th scope="row">What comes next</th>
+          <td data-app="QIZU">A weighted draw. Nothing is ever due.</td>
+          <td data-app="Anki">A date for every card, from a scheduler (FSRS or the older SM-2).</td>
+          <td data-app="Quizlet">Learn adapts to your answers. Spaced repetition exists on the website.</td>
+        </tr>
+        <tr>
+          <th scope="row">Typing for free</th>
+          <td data-app="QIZU">Unlimited</td>
+          <td data-app="Anki">Unlimited</td>
+          <td data-app="Quizlet">A limited number of Learn rounds per set</td>
+        </tr>
+        <tr>
+          <th scope="row">Ready-made lists</th>
+          <td data-app="QIZU">43 lists for HSK, JLPT, TOPIK, CEFR and work English. One is free, all come with QIZU+.</td>
+          <td data-app="Anki">Thousands of free decks shared by users</td>
+          <td data-app="Quizlet">Sets made by other users</td>
+        </tr>
+        <tr>
+          <th scope="row">What a card can hold</th>
+          <td data-app="QIZU">Text, up to three sides</td>
+          <td data-app="Anki">Text, images, sound, formulas, your own layouts</td>
+          <td data-app="Quizlet">Text, images, audio</td>
+        </tr>
+        <tr>
+          <th scope="row">Works on</th>
+          <td data-app="QIZU">Android. iPhone is coming soon. No web or desktop version.</td>
+          <td data-app="Anki">Windows, Mac, Linux, Android, iPhone, web</td>
+          <td data-app="Quizlet">Web, Android, iPhone</td>
+        </tr>
+        <tr>
+          <th scope="row">Ads</th>
+          <td data-app="QIZU">None</td>
+          <td data-app="Anki">None</td>
+          <td data-app="Quizlet">Yes, on the free plan</td>
+        </tr>
+        <tr>
+          <th scope="row">Price</th>
+          <td data-app="QIZU">Free with 3 sets, 100 cards of your own and one ready-made list. QIZU+ is a monthly or yearly subscription.</td>
+          <td data-app="Anki">Free on computers and Android. The iPhone app costs $24.99 once (US price).</td>
+          <td data-app="Quizlet">Free with limits. Plus and Plus Unlimited are subscriptions.</td>
+        </tr>
+        <tr>
+          <th scope="row">Taking your cards with you</th>
+          <td data-app="QIZU">CSV export of every set, at every tier</td>
+          <td data-app="Anki">Text files or complete decks, free</td>
+          <td data-app="Quizlet">Copy as text, for sets you made yourself. Not for sets copied from others.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Where the others are better</h2>
+
+    <h3>Anki</h3>
+    <ul>
+      <li>It plans every review around how fast you forget. FSRS, its newer
+        scheduler, adjusts to your own answers.</li>
+      <li>It’s free for as many cards as you like, on almost any device.</li>
+      <li>Cards can hold pictures, sound and formulas, and there are add-ons for
+        nearly everything else.</li>
+      <li>On Android, its whiteboard lets you practise writing characters by
+        hand.</li>
+    </ul>
+
+    <h3>Quizlet</h3>
+    <ul>
+      <li>If a teacher or classmate has already made your set, you can start in a
+        minute.</li>
+      <li>It has classroom games, and it runs in the browser.</li>
+      <li>It makes practice tests and study guides from your notes.</li>
+    </ul>
+
+    <h3>What QIZU doesn’t do</h3>
+    <ul>
+      <li><strong>No tones.</strong> Pinyin is checked without tone marks, so
+        <code>ma</code> is right for mā, má, mǎ and mà.</li>
+      <li><strong>No handwriting.</strong> You type. With a Pinyin keyboard that
+        means knowing the sound and recognising the character, not drawing it.</li>
+      <li><strong>No pictures on cards,</strong> and no shared decks from other
+        users.</li>
+      <li><strong>The app is in English only.</strong></li>
+      <li><strong>The HSK 3.0 lists follow the 2021 standard,</strong> not the
+        syllabus of the exam that starts in December 2026.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Moving your cards</h2>
+    <p><strong>From Quizlet:</strong> open a set you made, choose Export, then Copy
+    text. In QIZU, create a set and choose <em>Paste a list</em>.</p>
+    <p><strong>From Anki:</strong> on a computer, choose File, Export, Notes in Plain
+    Text. Delete any lines at the top that start with <code>#</code>, then import
+    the file in QIZU. This works for plain cards. Anki writes bold text and other
+    formatting as HTML, and QIZU would show the code.</p>
+    <p>Your cards come along, your review history doesn’t. The free tier holds 100
+    cards of your own.</p>
+  </section>
+
+  <section class="card">
+    <h2>Try it with one list</h2>
+    <p>The first ready-made list is free, whatever its size, and you don’t need an
+    account. HSK 1 is 150 words. An evening is enough to find out whether typing
+    suits you.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=io.a51.qizu">Get QIZU on Google&nbsp;Play</a>
+
+    <div class="note">
+      <p>Is something here wrong or out of date? Write to
+      <a href="mailto:hi@QIZU.net">hi@QIZU.net</a> and we’ll correct it.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Sources</h2>
+    <p class="src">All read on 11 December 2026. Prices and limits change, and differ by country.</p>
+    <ul class="src">
+      <li>Anki manual: <a href="https://docs.ankiweb.net/manual/templates/fields">checking a typed answer</a>,
+        <a href="https://docs.ankiweb.net/manual/studying">answer buttons and falling behind</a>,
+        <a href="https://docs.ankiweb.net/manual/deck-options">FSRS</a>,
+        <a href="https://docs.ankiweb.net/manual/exporting">exporting</a>,
+        <a href="https://docs.ankiweb.net/faqs/i-am-going-on-vacation-can-i-pause-the-scheduler">pausing the scheduler</a></li>
+      <li>Anki Forums: <a href="https://forums.ankiweb.net/t/anki-showing-too-many-cards-since-a-study-break/34967">1,700 due cards after a study break</a>,
+        <a href="https://forums.ankiweb.net/t/auto-rate-typed-answer-official-thread/504">the auto-rate add-on</a></li>
+      <li>Anki <a href="https://apps.ankiweb.net/">downloads</a>,
+        <a href="https://apps.apple.com/us/app/ankimobile-flashcards/id373493387">AnkiMobile price</a>,
+        <a href="https://play.google.com/store/apps/details?id=com.ichi2.anki">AnkiDroid on Google Play</a></li>
+      <li>Quizlet Help Center: <a href="https://help.quizlet.com/hc/en-us/articles/360030841732-Studying-on-Quizlet">study modes and free limits</a>,
+        <a href="https://help.quizlet.com/hc/en-us/articles/48324742264077-Studying-with-Spaced-Repetition">spaced repetition</a>,
+        <a href="https://help.quizlet.com/hc/en-us/articles/360030560092-Reporting-bad-ads">ads</a>,
+        <a href="https://help.quizlet.com/hc/en-us/articles/360034345672-Exporting-your-sets">exporting</a></li>
+      <li><a href="https://quizlet.com/upgrade">Quizlet plans</a></li>
+    </ul>
+    <p class="src">Anki and Quizlet are trademarks of their owners. QIZU is not
+    connected with either.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <img src="img/qizu-mark.png" alt="QIZU logo" width="28" height="28" />
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="data_deletion.html">Data deletion</a>
+    <a href="mailto:hi@QIZU.net">hi@QIZU.net</a>
+    <span class="copy">&copy; <a href="https://a51.io">A51</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

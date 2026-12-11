@@ -106,6 +106,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offs
   border-radius:999px;padding:.6em 1.25em;white-space:nowrap;  /* §9 stadium */
 }
 .top .toplink:hover{border-color:var(--teal);background:var(--teal-container)}
+.top .navlink{margin-left:auto;color:var(--ink-variant);text-decoration:none;font-weight:700;font-size:.875rem;letter-spacing:.02em;white-space:nowrap}
+.top .navlink:hover{color:var(--teal);text-decoration:underline}
+.top .navlink + .toplink{margin-left:6px}
 
 /* ---------- hero ---------- */
 .hero{
@@ -502,6 +505,7 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
 <header class="wrap top">
   <img src="img/qizu-mark.png" alt="" width="48" height="48">
   <span class="name">QIZU</span>
+  <a class="navlink" href="anki-quizlet-alternative.html">vs Anki &amp; Quizlet</a>
   <a class="toplink" href="https://play.google.com/store/apps/details?id=io.a51.qizu">Google&nbsp;Play</a>
 </header>
 
@@ -1055,6 +1059,7 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
 <footer>
   <div class="wrap frow">
     <img src="img/qizu-mark.png" alt="QIZU logo" width="32" height="32">
+    <a href="anki-quizlet-alternative.html">QIZU vs Anki &amp; Quizlet</a>
     <a href="privacy.html">Privacy</a>
     <a href="data_deletion.html">Data deletion</a>
     <a href="mailto:hi@QIZU.net">hi@QIZU.net</a>
