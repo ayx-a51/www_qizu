@@ -78,113 +78,113 @@
           ]
         },
         {
-          "id": "zh-hsk3",
+          "id": "zh-hsk3-2025",
           "name": "HSK 3.0 (Levels 1–6)",
           "sets": [
             {
-              "id": "zh-hsk3-1",
+              "id": "zh-hsk3-2025-1",
               "name": "HSK 3.0 — Level 1",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_1.csv",
-              "words": 506
+              "csv": "zh_hsk3_2025_1.csv",
+              "words": 300
             },
             {
-              "id": "zh-hsk3-2",
+              "id": "zh-hsk3-2025-2",
               "name": "HSK 3.0 — Level 2",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_2.csv",
-              "words": 750
+              "csv": "zh_hsk3_2025_2.csv",
+              "words": 197
             },
             {
-              "id": "zh-hsk3-3",
+              "id": "zh-hsk3-2025-3",
               "name": "HSK 3.0 — Level 3",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_3.csv",
-              "words": 953
+              "csv": "zh_hsk3_2025_3.csv",
+              "words": 491
             },
             {
-              "id": "zh-hsk3-4",
+              "id": "zh-hsk3-2025-4",
               "name": "HSK 3.0 — Level 4",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_4.csv",
-              "words": 972
+              "csv": "zh_hsk3_2025_4.csv",
+              "words": 990
             },
             {
-              "id": "zh-hsk3-5",
+              "id": "zh-hsk3-2025-5",
               "name": "HSK 3.0 — Level 5",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_5.csv",
-              "words": 1059
+              "csv": "zh_hsk3_2025_5.csv",
+              "words": 1579
             },
             {
-              "id": "zh-hsk3-6",
+              "id": "zh-hsk3-2025-6",
               "name": "HSK 3.0 — Level 6",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_6.csv",
-              "words": 1123
+              "csv": "zh_hsk3_2025_6.csv",
+              "words": 1777
             }
           ]
         },
         {
-          "id": "zh-hsk3-adv",
+          "id": "zh-hsk3-2025-adv",
           "name": "HSK 3.0 (Levels 7–9)",
           "sets": [
             {
-              "id": "zh-hsk3-79a",
+              "id": "zh-hsk3-2025-79a",
               "name": "HSK 3.0 — Levels 7–9 (Part A)",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_79a.csv",
-              "words": 1869
+              "csv": "zh_hsk3_2025_79a.csv",
+              "words": 1854
             },
             {
-              "id": "zh-hsk3-79b",
+              "id": "zh-hsk3-2025-79b",
               "name": "HSK 3.0 — Levels 7–9 (Part B)",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_79b.csv",
-              "words": 1869
+              "csv": "zh_hsk3_2025_79b.csv",
+              "words": 1854
             },
             {
-              "id": "zh-hsk3-79c",
+              "id": "zh-hsk3-2025-79c",
               "name": "HSK 3.0 — Levels 7–9 (Part C)",
               "dims": [
                 8,
                 10,
                 1
               ],
-              "csv": "zh_hsk3_79c.csv",
-              "words": 1868
+              "csv": "zh_hsk3_2025_79c.csv",
+              "words": 1854
             }
           ]
         }
