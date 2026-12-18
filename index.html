@@ -10,11 +10,17 @@
 <meta property="og:title" content="QIZU — flashcards that stick">
 <meta property="og:description" content="Draw a card, type the answer, and QIZU checks it. Weak cards come back on their own — no schedules, no due-date pile-ups. Every ready-made word spoken aloud (QIZU+).">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="QIZU">
 <meta property="og:url" content="https://qizu.net/">
 <meta property="og:image" content="https://qizu.net/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://qizu.net/">
+<!-- App Store: on the day QIZU is live there, add Safari's Smart App Banner
+     here, <meta name="apple-itunes-app" content="app-id=6835465528">, and in
+     the JSON-LD below make "operatingSystem" "ANDROID, IOS" and add
+     https://apps.apple.com/app/id6835465528 to "sameAs". -->
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -471,6 +477,47 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
   .shots.two{grid-template-columns:1fr;max-width:320px}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "QIZU",
+      "alternateName": "QIZU – Vocabulary Flashcards",
+      "description": "Flashcards you type: QIZU checks the answer, so “close enough” never sneaks past. HSK, JLPT, TOPIK and CEFR word lists, every word spoken (QIZU+).",
+      "url": "https://qizu.net/",
+      "image": "https://qizu.net/img/og.png",
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "EducationalApplication",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=io.a51.qizu",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=io.a51.qizu"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://a51.io/#organization",
+        "name": "A51",
+        "url": "https://a51.io/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "QIZU",
+      "alternateName": "qizu.net",
+      "url": "https://qizu.net/",
+      "publisher": {
+        "@id": "https://a51.io/#organization"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
