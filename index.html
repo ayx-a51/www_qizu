@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QIZU — flashcards that stick</title>
-<meta name="description" content="Flashcards you type — QIZU checks the answer, so “close enough” never sneaks past. HSK, JLPT, TOPIK and CEFR lists, every word spoken (QIZU+). Free on Android, coming soon to iPhone.">
+<meta name="description" content="Flashcards you type — QIZU checks the answer, so “close enough” never sneaks past. HSK, JLPT, TOPIK and CEFR lists, every word spoken (QIZU+). Free on Android and iPhone.">
 <meta name="theme-color" content="#00796B">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="QIZU — flashcards that stick">
@@ -17,10 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://qizu.net/">
-<!-- App Store: on the day QIZU is live there, add Safari's Smart App Banner
-     here, <meta name="apple-itunes-app" content="app-id=6835465528">, and in
-     the JSON-LD below make "operatingSystem" "ANDROID, IOS" and add
-     https://apps.apple.com/app/id6835465528 to "sameAs". -->
+<meta name="apple-itunes-app" content="app-id=6835465528">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -112,6 +109,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offs
   border-radius:999px;padding:.6em 1.25em;white-space:nowrap;  /* §9 stadium */
 }
 .top .toplink:hover{border-color:var(--teal);background:var(--teal-container)}
+.top .toplink+.toplink{margin-left:0}
 
 /* ---------- hero ---------- */
 .hero{
@@ -132,6 +130,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offs
 }
 .play .tri{width:0;height:0;border-left:.72em solid #fff;border-top:.46em solid transparent;border-bottom:.46em solid transparent}
 .play:hover{background:var(--on-teal-container)}
+.stores{display:flex;flex-wrap:wrap;column-gap:12px}
 .free{margin-top:14px;color:var(--ink-variant);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
 
 /* ---------- the hero phone (hand-built, not a screenshot) ----------
@@ -488,11 +487,12 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
       "description": "Flashcards you type: QIZU checks the answer, so “close enough” never sneaks past. HSK, JLPT, TOPIK and CEFR word lists, every word spoken (QIZU+).",
       "url": "https://qizu.net/",
       "image": "https://qizu.net/img/og.png",
-      "operatingSystem": "ANDROID",
+      "operatingSystem": "ANDROID, IOS",
       "applicationCategory": "EducationalApplication",
       "downloadUrl": "https://play.google.com/store/apps/details?id=io.a51.qizu",
       "sameAs": [
-        "https://play.google.com/store/apps/details?id=io.a51.qizu"
+        "https://play.google.com/store/apps/details?id=io.a51.qizu",
+        "https://apps.apple.com/app/id6835465528"
       ],
       "offers": {
         "@type": "Offer",
@@ -550,6 +550,7 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
   <img src="img/qizu-mark.png" alt="" width="48" height="48">
   <span class="name">QIZU</span>
   <a class="toplink" href="https://play.google.com/store/apps/details?id=io.a51.qizu">Google&nbsp;Play</a>
+  <a class="toplink" href="https://apps.apple.com/app/id6835465528">App&nbsp;Store</a>
 </header>
 
 <main>
@@ -562,8 +563,11 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
         you were right. No flipping the card over, no grading yourself — though on
         lighter days, Choices and Self-check are one tap away.</p>
       <p class="pitch">Typing is what makes it stick.</p>
-      <a class="play" href="https://play.google.com/store/apps/details?id=io.a51.qizu"><span class="tri" aria-hidden="true"></span>Get it on Google&nbsp;Play</a>
-      <p class="free">Free &middot; Android &middot; iPhone coming soon &middot; No ads &middot; In&#8209;app purchases</p>
+      <div class="stores">
+        <a class="play" href="https://play.google.com/store/apps/details?id=io.a51.qizu"><span class="tri" aria-hidden="true"></span>Get it on Google&nbsp;Play</a>
+        <a class="play" href="https://apps.apple.com/app/id6835465528">Get it on the App&nbsp;Store</a>
+      </div>
+      <p class="free">Free &middot; Android &amp; iPhone &middot; No ads &middot; In&#8209;app purchases</p>
     </div>
 
     <figure class="hero-art" role="img" aria-label="The QIZU test screen: the Chinese card 你好 has just been answered correctly — the card flashes mint with a check mark and a burst of sparkles, and the answer field holds the typed pinyin ‘ni hao’.">
@@ -1093,8 +1097,11 @@ footer .copy{margin-left:auto;color:var(--ink-variant);font-size:.9rem}
     <h2>Type it.<br><span class="hollow">Know it.</span></h2>
     <span class="mark" aria-hidden="true"><i></i><b></b></span>
     <br>
-    <a class="play" href="https://play.google.com/store/apps/details?id=io.a51.qizu"><span class="tri" aria-hidden="true"></span>Get it on Google&nbsp;Play</a>
-    <p class="free">Free &middot; Android &middot; iPhone coming soon &middot; No ads &middot; In&#8209;app purchases</p>
+    <div class="stores">
+      <a class="play" href="https://play.google.com/store/apps/details?id=io.a51.qizu"><span class="tri" aria-hidden="true"></span>Get it on Google&nbsp;Play</a>
+      <a class="play" href="https://apps.apple.com/app/id6835465528">Get it on the App&nbsp;Store</a>
+    </div>
+    <p class="free">Free &middot; Android &amp; iPhone &middot; No ads &middot; In&#8209;app purchases</p>
   </section>
 
 </main>

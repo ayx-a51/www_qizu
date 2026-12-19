@@ -77,6 +77,14 @@ a:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:v
   border-radius:999px;padding:.6em 1.25em;white-space:nowrap;
 }
 .top .toplink:hover{border-color:var(--teal);background:var(--teal-container)}
+.top .toplink+.toplink{margin-left:0}
+/* Two store links don't fit beside the name on a phone: they take a row
+   of their own under it. */
+@media (max-width:520px){
+  .top{flex-wrap:wrap;row-gap:12px}
+  .top .home{flex-basis:100%}
+  .top .toplink{margin-left:0}
+}
 
 /* ---------- page head ---------- */
 .pagehead{padding-block:clamp(10px,2vw,20px) clamp(20px,3vw,28px)}
