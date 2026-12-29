@@ -35,7 +35,7 @@
   <div class="pagehead">
     <p class="kicker">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 20 December 2026</p>
+    <p class="updated">Last updated: 29 December 2026</p>
     <p class="intro">QIZU holds the quiz sets you build and how you are doing
     with them. This page describes exactly what is stored, where, and how to
     remove it.</p>
@@ -50,8 +50,13 @@
     receive your email address and, if you choose to share it, your name; if
     you choose Apple's <em>Hide My Email</em>, we receive only a private relay
     address from Apple that forwards to your inbox, never your real address.
-    Either way, this is used solely to identify your account. In every case the
-    app stores the quiz sets and cards you create
+    When you create an account with your email address and a password, we
+    receive that email address; your password goes to Firebase
+    Authentication, Google's sign-in service, which stores it only in hashed
+    form, so we never see it. Firebase also sends the emails that confirm
+    your address and reset your password. Whichever way you sign in, the
+    email address and name are used solely to identify your account. In every
+    case the app stores the quiz sets and cards you create
     and your practice statistics (cards answered, time practiced, streaks). If
     you subscribe to QIZU+, we also keep a record of that subscription (see
     <em>Subscriptions</em> below). We do not collect any other personal
@@ -182,9 +187,11 @@
     <h2>Your rights</h2>
     <p>You can delete your account and all data directly in the app
     (<strong>Settings &rarr; Delete account</strong>), or follow our
-    <a href="data_deletion.html">Data Deletion Policy</a>. If you signed in
-    with Apple, deleting your account also revokes QIZU's Sign in with Apple
-    access to your Apple Account. Individual quiz sets
+    <a href="data_deletion.html">Data Deletion Policy</a>. This works the
+    same however you sign in: with Google, with Apple, or with an email
+    address and password, whose stored password is deleted with the account.
+    If you signed in with Apple, deleting your account also revokes QIZU's
+    Sign in with Apple access to your Apple Account. Individual quiz sets
     can be exported as CSV inside the app; you may also request a copy of your
     data via the contact below.</p>
 
