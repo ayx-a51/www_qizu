@@ -58,14 +58,14 @@
     email address and name are used solely to identify your account. In every
     case the app stores the quiz sets and cards you create
     and your practice statistics (cards answered, time practiced, streaks). If
-    you subscribe to QIZU+, we also keep a record of that subscription (see
-    <em>Subscriptions</em> below). We do not collect any other personal
+    you buy QIZU+, we also keep a record of that purchase (see
+    <em>Subscriptions and purchases</em> below). We do not collect any other personal
     data.</p>
 
     <h2>Purpose of data collection</h2>
     <p>Your data is used solely to sync your quiz library across your devices,
     to show you your own learning statistics within the app, and to unlock
-    QIZU+ on your devices when you subscribe or redeem a code.</p>
+    QIZU+ on your devices when you buy it or redeem a code.</p>
 
     <h2>Data storage and security</h2>
     <p>We store your data securely on Google's Firebase platform (Cloud
@@ -84,13 +84,17 @@
     As with any Firebase-backed app, Google records the IP address and user
     agent of requests for sign-in security and in function logs.</p>
 
-    <p>Two kinds of content are fetched from static web servers rather than
-    Firebase: ready-made word lists from qizu.net (served by GitHub Pages) and
-    card audio from audio.qizu.net (served by Cloudflare). The app downloads a
+    <p>Three kinds of content are fetched from static web servers rather than
+    Firebase: ready-made word lists and one small file about price offers from
+    qizu.net (served by GitHub Pages), and card audio from audio.qizu.net
+    (served by Cloudflare). The app downloads a
     card's audio while you practise, whether or not you have QIZU+, which is
-    needed only to play it. Like any web server, they record the IP address and
+    needed only to play it. It loads the file about price offers about once a
+    day and when you open the QIZU+ screen, to know whether an offer for QIZU+
+    is running; the file is public and the same for everybody, and the request
+    says nothing about you. Like any web server, they record the IP address and
     user agent of each request in their logs. A request names only the list or
-    the audio file being fetched — audio files are identified by an opaque
+    the file being fetched — audio files are identified by an opaque
     code, and your own cards are never sent to either server.</p>
 
     <p>On iPhone, QIZU's widgets, Siri and Spotlight work on the iPhone itself.
@@ -116,26 +120,27 @@
   </section>
 
   <section class="card">
-    <h2>Subscriptions</h2>
-    <p>The optional QIZU+ subscription is processed entirely by Google Play on
-    Android and by Apple's App Store on iPhone. We never see or store your
-    payment details.</p>
+    <h2>Subscriptions and purchases</h2>
+    <p>QIZU+, as a subscription or bought once for life, is optional and
+    processed entirely by Google Play on Android and by Apple's App Store on
+    iPhone. We never see or store your payment details.</p>
 
-    <p>On Android, when you subscribe, the app passes Google Play's purchase
-    token for that subscription to our server, which asks Google Play to
+    <p>On Android, when you buy QIZU+, the app passes Google Play's purchase
+    token to our server, which asks Google Play to
     confirm it and stores, with your account: the token, which plan you chose,
-    the subscription's status (for example active, cancelled or paused), when
-    the current period ends, and when Google last confirmed it.</p>
+    a subscription's status (for example active, cancelled or paused) and when
+    its current period ends, when QIZU+ for life was bought, and when Google
+    last confirmed it.</p>
 
     <p>On iPhone, the app passes the App Store's signed record of your
     purchase to our server, which checks it with Apple and stores, with your
-    account: the purchase's transaction ID, which plan you chose, the
-    subscription's status, when the current period ends, and when Apple last
-    confirmed it. When you buy while signed in, the app gives Apple an
+    account: the purchase's transaction ID, which plan you chose, its status,
+    when a subscription's current period ends, when QIZU+ for life was bought,
+    and when Apple last confirmed it. When you buy while signed in, the app gives Apple an
     identifier derived from your QIZU account ID, so that Apple's records of
     the purchase name the account it belongs to. Apple tells our server
     directly about every purchase, renewal, cancellation and refund. You can
-    also subscribe on iPhone without signing in: QIZU+ then works on that
+    also buy QIZU+ on iPhone without signing in: QIZU+ then works on that
     iPhone only. Apple still tells our server about the purchase, which keeps
     a record of it (its transaction ID, plan, status, purchase date and
     period end) that names no account and holds no name or email address.
@@ -143,15 +148,15 @@
     above.</p>
 
     <p>This lets QIZU+ follow your account to your other devices, and makes
-    sure one subscription unlocks one account. The server checks again with
+    sure one purchase unlocks one account. The server checks again with
     Google Play or Apple from time to time — for example when a period ends —
     so that a renewal, a cancellation or a refund reaches all your devices.
     These records are deleted together with your account. One thing stays:
-    for a subscription bought on iPhone while signed in, a note that the
+    for a purchase made on iPhone while signed in, a note that the
     identifier derived from your account ID (see above) has been released,
     with the date, and nothing else. Apple keeps that identifier on the
-    purchase, and the note lets another QIZU account take over a subscription
-    that is still running. A record that names
+    purchase, and the note lets another QIZU account take over QIZU+ for life
+    or a subscription that is still running. A record that names
     no account, from an iPhone purchase made without signing in, is kept: no
     account's deletion reaches it. The subscription itself stays with Google
     Play or the App Store, so cancel it there if you no longer want it.</p>
