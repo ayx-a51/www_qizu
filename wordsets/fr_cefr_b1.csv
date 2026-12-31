@@ -108,7 +108,7 @@ batterie; la batterie,battery
 signal; le signal,signal
 version; la version,version
 panne; la panne,breakdown
-caméra; la caméra,camera
+caméra; la caméra,camera (for filming); video camera
 enregistrement; l'enregistrement; un enregistrement,recording
 laboratoire; le laboratoire,laboratory
 électricité; l'électricité; une électricité,electricity
@@ -315,7 +315,7 @@ fer; le fer,iron
 bois; le bois,wood; woods
 pierre; la pierre,stone
 plastique; le plastique,plastic
-tissu; le tissu,fabric; tissue
+tissu; le tissu,fabric; tissue (of the body)
 coton; le coton,cotton
 cuir; le cuir,leather
 or; l'or; un or,gold
@@ -404,7 +404,7 @@ trier,to sort
 mélanger,to mix
 séparer,to separate
 diviser,to divide
-réunir,to gather
+réunir,to bring together; to gather
 attacher,to attach; to tie
 relier,to link; to connect
 brancher,to plug in
@@ -532,12 +532,12 @@ privé,private
 social,social
 économique,economic; cheap
 professionnel,professional
-individuel,individual
+individuel,individual (adjective)
 commun,common; shared
 culturel,cultural
 naturel,natural
 réel,real
-concret,concrete
+concret,concrete (not abstract)
 abstrait,abstract
 pratique,practical; handy
 technique,technical
@@ -711,7 +711,7 @@ baleine; la baleine,whale
 dauphin; le dauphin,dolphin
 aigle; l'aigle; un aigle,eagle
 hibou; le hibou,owl
-corbeau; le corbeau,crow
+corbeau; le corbeau,raven; crow
 pigeon; le pigeon,pigeon
 perroquet; le perroquet,parrot
 écureuil; l'écureuil; un écureuil,squirrel
@@ -740,7 +740,7 @@ paupière; la paupière,eyelid
 mâchoire; la mâchoire,jaw
 veine; la veine,vein
 rein; le rein,kidney
-tension; la tension,blood pressure
+tension; la tension,blood pressure; tension
 pouls; le pouls,pulse
 cicatrice; la cicatrice,scar
 bosse; la bosse,bump
@@ -782,7 +782,7 @@ gobelet; le gobelet,cup; tumbler
 paille; la paille,straw
 levure; la levure,yeast
 pâte; la pâte,dough; batter
-mie; la mie,crumb (of bread)
+mie; la mie,soft part of bread; crumb (inside of the loaf)
 croûte; la croûte,crust
 tartine; la tartine,slice of bread
 galette; la galette,flat cake
@@ -832,8 +832,8 @@ morue; la morue,cod
 coquillage; le coquillage,shellfish; seashell
 cidre; le cidre,cider
 champagne; le champagne,champagne
-limonade; la limonade,lemonade
-infusion; l'infusion; une infusion,herbal tea
+limonade; la limonade,lemon soda; lemonade (fizzy)
+infusion; l'infusion; une infusion,infusion; herbal tea
 tisane; la tisane,herbal tea
 alcool; l'alcool; un alcool,alcohol
 glaçon; le glaçon,ice cube
@@ -844,7 +844,7 @@ caoutchouc; le caoutchouc,rubber
 carton; le carton,cardboard
 brique; la brique,brick
 ciment; le ciment,cement
-béton; le béton,concrete
+béton; le béton,concrete (building material)
 acier; l'acier; un acier,steel
 bronze; le bronze,bronze
 argile; l'argile; une argile,clay
@@ -913,7 +913,7 @@ chef-d'œuvre; le chef-d'œuvre,masterpiece
 teinte; la teinte,shade; tint
 cadre; le cadre,frame; setting
 photographie; la photographie,photography
-appareil photo; l'appareil photo; un appareil photo,camera
+appareil photo; l'appareil photo; un appareil photo,camera (for photos)
 cliché; le cliché,snapshot; cliché
 tournage; le tournage,filming; shoot
 réalisateur; le réalisateur,film director
@@ -929,11 +929,11 @@ lecteur; le lecteur,reader; player (device)
 lecture; la lecture,reading
 librairie; la librairie,bookstore
 éditeur; l'éditeur; un éditeur,publisher; editor
-rédaction; la rédaction,essay; editing
+rédaction; la rédaction,essay; writing
 brouillon; le brouillon,rough draft
 mélodie; la mélodie,melody
 refrain; le refrain,chorus (song)
-parole; la parole,spoken word; lyrics
+parole; la parole,(spoken) word; speech (ability to speak); lyrics (in the plural)
 voix; la voix,voice; vote
 flûte; la flûte,flute
 trompette; la trompette,trumpet
@@ -962,7 +962,7 @@ quotidien; le quotidien,daily life; daily paper
 emploi du temps; l'emploi du temps; un emploi du temps,timetable; schedule
 pause; la pause,break; pause
 jour férié; le jour férié,public holiday
-réveillon; le réveillon,festive eve dinner
+réveillon; le réveillon,Christmas Eve dinner; New Year's Eve party
 stage; le stage,internship
 stagiaire; le stagiaire,intern
 apprenti; l'apprenti; un apprenti,apprentice
@@ -981,7 +981,7 @@ emprunt; l'emprunt; un emprunt,loan
 distributeur; le distributeur,cash machine
 virement; le virement,bank transfer
 chèque; le chèque,check; cheque
-liquide; le liquide,cash
+liquide; le liquide,cash; liquid
 devise; la devise,currency; motto
 héritage; l'héritage; un héritage,inheritance; heritage
 propriété; la propriété,property; ownership
@@ -1010,7 +1010,7 @@ partenaire; le partenaire,partner
 adversaire; l'adversaire; un adversaire,opponent
 ennemi; l'ennemi; un ennemi,enemy
 foule; la foule,crowd
-individu; l'individu; un individu,individual
+individu; l'individu; un individu,individual (person)
 jumeau; le jumeau,twin
 neveu; le neveu,nephew
 nièce; la nièce,niece

@@ -50,7 +50,7 @@ anniversary,the yearly date of a past event
 annoy,to make someone a little angry
 annoying,making you feel a little angry
 anxious,worried and nervous
-anymore,no longer; not now as before
+anymore,any longer (used with 'not')
 anyway,in spite of that; whatever happens
 anywhere,in or to any place
 apart,away from each other; separated
@@ -71,7 +71,7 @@ armchair,a soft chair with side supports
 armed,carrying a weapon
 artificial,made by people; not natural
 asleep,sleeping; not awake
-assistant,helping and ranked just below the main person
+assistant,a person who helps someone in their work; ranked just below the main person
 association,a group of people with a shared purpose
 astronaut,a person who travels into space
 athlete,a person who is good at sport
@@ -407,7 +407,7 @@ expert,a person who knows a subject very well
 explain,to make something clear to someone
 explanation,words that make something clear
 explore,to look around a new place carefully
-express,a fast train or bus with few stops
+express,to show a feeling or idea in words; a fast train or bus with few stops
 expression,the look on a face; a common phrase
 extra,more than usual or needed
 extremely,to a very great degree
@@ -444,7 +444,7 @@ fit,healthy and strong in body
 fix,a repair; an answer to a problem
 flea,a tiny jumping insect that bites animals
 flight,a trip by plane
-float,a decorated truck in a parade
+float,to stay on top of water; a decorated truck in a parade
 flood,a lot of water covering dry land
 flour,powder from grain used for baking bread
 fog,thick cloud near the ground
@@ -471,7 +471,7 @@ friendship,a close relation between people who like each other
 frighten,to make someone afraid
 frightened,feeling fear; afraid
 frightening,making you feel fear; scary
-fry,a thin potato piece cooked in oil
+fry,to cook in hot oil; a thin potato piece cooked in oil
 fully,completely; totally
 function,to work; to operate
 furniture,things like tables and chairs
@@ -512,7 +512,7 @@ gun,a weapon that shoots bullets
 half-price,costing fifty percent of the normal cost
 ham,meat from a pig's leg
 handbag,a woman's small carrying case for personal items
-handicapped,disabled; unable to use body parts fully
+handicapped,disabled (old word that many people find offensive)
 handle,the part of an object made for holding
 happily,in a glad and pleased way
 happiness,the feeling of being glad; joy
@@ -598,7 +598,7 @@ killer,a person who murders
 kilo,a unit of weight (1000 grams)
 kilogram,a metric unit of weight (about 2.2 pounds)
 kilometer,a metric unit of distance (about 0.62 miles)
-kindly,warm and gentle toward others
+kindly,in a nice and helpful way; warm and gentle toward others
 kingdom,a country ruled by a royal family
 kit,a set of tools or equipment
 knock,the sound of hitting a door
@@ -607,7 +607,7 @@ labor,hard physical work
 lack,not having enough of something
 lake,a big area of inland water
 lamp,a device that gives light
-land,to come down to the ground
+land,the part of the earth that is not sea; to come down to the ground
 landscape,a wide view of countryside
 lane,a narrow road
 last,final; after all the others
@@ -616,7 +616,7 @@ latter,the second of two mentioned
 law,an official rule of a country
 lawyer,a person who defends people in court
 laziness,the habit of avoiding work
-lead,the front position in a race
+lead,to guide or be in charge of others; the front position in a race
 learner,a person who is studying
 least,the smallest amount
 leather,material made from animal skin
@@ -628,7 +628,7 @@ lend,to let someone borrow something
 less,to a smaller degree; not so much
 level,the height or amount of something
 liberty,freedom to act as you wish
-license,to give official permission
+license,an official paper that allows you to do something; to give official permission
 lie,to say untrue things; to rest flat
 lifestyle,a person's daily habits and choices
 likely,probably going to happen
@@ -647,7 +647,7 @@ lover,a romantic partner
 low,not high; near the ground
 luckily,by good chance
 lunchtime,the midday meal hour
-lyric,expressing personal feelings (poetry)
+lyric,the words of a song (usually plural); expressing personal feelings (poetry)
 mad,very angry; crazy
 magic,having strange wonderful powers
 main course,the biggest dish of a meal
@@ -713,7 +713,7 @@ nearly,almost; not quite
 necessary,needed; that must be done
 negative,expressing no; bad or harmful
 nervous,worried and a little afraid
-net,remaining after costs are taken away
+net,knotted string for catching fish or stopping a ball; remaining after costs are taken away
 next,immediately after this
 next to,beside; at the side of
 no one,not any person; nobody
@@ -750,7 +750,7 @@ out of,away from the inside
 oven,a hot box for baking food
 overseas,in or to a foreign country
 overweight,heavier than is healthy
-pacific,calm and peaceful by nature
+Pacific,the largest ocean on Earth (between Asia and America)
 pack,a set of things wrapped together
 painter,an artist who makes pictures with a brush
 pal,a close friend
@@ -758,7 +758,7 @@ pan,a metal pot for cooking food
 panic,sudden strong fear you cannot control
 part,one piece of something bigger
 partly,not completely; to some degree
-pass,a card that lets you enter
+pass,to go past something; to succeed in a test; a card that lets you enter
 passage,a narrow way through; a short piece of writing
 passenger,a person traveling in a vehicle but not driving
 pasta,Italian noodle food like spaghetti
@@ -1109,12 +1109,12 @@ teenage,describing someone between 13 and 19 years old
 teenager,a person between 13 and 19 years old
 temperature,a measure of how hot or cold something is
 terrify,to fill someone with great fear
-terrorist,connected with violence used to frighten people
+terrorist,a person who uses violence to frighten people for political goals
 text,the written words of a piece of writing
 text message,a short note sent by mobile phone
 textbook,a book used to study a school subject
 theirs,the one belonging to them
-themselves,them and nobody else
+themselves,used when 'they' do something to 'them'
 therefore,for that reason
 thief,a person who takes what is not theirs
 third,coming right after second; number 3
@@ -1167,7 +1167,7 @@ unforgettable,so remarkable you always remember it
 unfortunately,sadly; as a result of bad luck
 unhappy,feeling sad or not pleased
 unhealthy,harmful to your body
-uniform,the same throughout; not changing
+uniform,special clothes worn by all members of a group; the same throughout
 unimportant,not worth much attention; minor
 unit,a single whole part of a larger group
 university,a place for advanced study after school
@@ -1207,7 +1207,7 @@ website,a group of pages on the internet
 wedding,a ceremony where two people marry
 weekday,a day that is not the weekend
 weekly,happening once every week
-weep,an act of crying
+weep,to cry (literary)
 weigh,to measure how heavy something is
 weight,how heavy something or someone is
 well-known,famous; recognized by many people

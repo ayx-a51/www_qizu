@@ -323,7 +323,7 @@ Koffer; der Koffer,suitcase
 Pass; der Pass,passport
 Grenze; die Grenze,border
 Karte; die Karte,map; card
-Parkplatz; der Parkplatz,car park
+Parkplatz; der Parkplatz,car park; parking space
 Fahrer; der Fahrer,driver
 Arbeit; die Arbeit,work
 Beruf; der Beruf,profession; job
@@ -507,7 +507,7 @@ fallen,to fall
 schwimmen,to swim
 regnen,to rain
 ankommen,to arrive
-anrufen,to call up
+anrufen,to call; to phone
 heißen,to be called
 groß,big; tall
 klein,small
@@ -598,7 +598,7 @@ mehr,more
 etwas,something; a bit
 nichts,nothing
 alles,everything
-jeder,everyone; each
+jeder,every; each; everyone
 viel,much; a lot
 wenig,little; few
 in,in

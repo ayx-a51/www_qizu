@@ -66,7 +66,7 @@ costumbre; la costumbre,habit; custom
 decepcionado,disappointed
 agradecido,grateful; thankful
 harto,fed up; sick of
-molesto,annoyed; bothered
+molesto,annoying; annoyed; bothered
 confiado,confident; trusting
 cariñoso,affectionate; loving
 capaz,capable; able
@@ -199,7 +199,7 @@ dieta; la dieta,diet
 peso; el peso,weight
 urgencia; la urgencia,emergency
 estante; el estante,shelf
-bombilla; la bombilla,light bulb
+bombilla; la bombilla,(light) bulb
 martillo; el martillo,hammer
 escoba; la escoba,broom
 olla; la olla,pot; saucepan
@@ -320,7 +320,7 @@ elección; la elección,choice; election
 necesidad; la necesidad,need
 voluntad; la voluntad,will; willpower
 intención; la intención,intention
-seguridad; la seguridad,safety; confidence
+seguridad; la seguridad,safety; security; confidence
 certeza; la certeza,certainty
 creencia; la creencia,belief
 fe; la fe,faith
@@ -361,7 +361,7 @@ herencia; la herencia,inheritance; heritage
 antepasado; el antepasado,ancestor
 pariente; el pariente,relative
 viudo; el viudo,widower
-soltero; el soltero,single person; bachelor
+soltero; el soltero,single (person); bachelor
 gemelo; el gemelo,twin
 mascota; la mascota,pet
 raza; la raza,race; breed
@@ -438,7 +438,7 @@ brócoli; el brócoli,broccoli
 calabaza; la calabaza,pumpkin; squash
 apio; el apio,celery
 espárrago; el espárrago,asparagus
-seta; la seta,wild mushroom
+seta; la seta,(wild) mushroom
 lenteja; la lenteja,lentil
 garbanzo; el garbanzo,chickpea
 trigo; el trigo,wheat
@@ -469,7 +469,7 @@ candado; el candado,padlock
 timbre; el timbre,doorbell
 percha; la percha,hanger
 cesta; la cesta,basket
-fregadero; el fregadero,kitchen sink
+fregadero; el fregadero,(kitchen) sink
 encimera; la encimera,countertop
 azulejo; el azulejo,tile
 ladrillo; el ladrillo,brick
@@ -492,7 +492,7 @@ terraza; la terraza,terrace; balcony
 balcón; el balcón,balcony
 patio; el patio,courtyard; yard
 inquilino; el inquilino,tenant
-mudanza; la mudanza,house move
+mudanza; la mudanza,(house) move
 limpieza; la limpieza,cleaning; cleanliness
 suciedad; la suciedad,dirt; filth
 polvo; el polvo,dust; powder
@@ -898,7 +898,7 @@ ciudadanía; la ciudadanía,citizenship
 vivienda; la vivienda,housing
 movimiento; el movimiento,movement
 protesta; la protesta,protest
-sindicato; el sindicato,trade union
+sindicato; el sindicato,(trade) union
 manifestante; el manifestante,demonstrator
 asociación; la asociación,association
 fundación; la fundación,foundation
@@ -937,7 +937,7 @@ derechos humanos; los derechos humanos,human rights
 constitución; la constitución,constitution
 tratado; el tratado,treaty
 pacto; el pacto,pact
-fianza; la fianza,bail
+fianza; la fianza,bail; (security) deposit
 culpable,guilty; at fault
 inocente,innocent
 democracia; la democracia,democracy
@@ -1037,7 +1037,7 @@ base de datos; la base de datos,database
 digital,digital
 virtual,virtual
 electrónico,electronic
-medios de comunicación; los medios de comunicación,mass media
+medios de comunicación; los medios de comunicación,(mass) media
 periodismo; el periodismo,journalism
 telediario; el telediario,TV news
 titular; el titular,headline
@@ -1072,7 +1072,7 @@ becario; el becario,intern
 aprendiz; el aprendiz,apprentice
 plantilla; la plantilla,staff; template
 departamento; el departamento,department
-sucursal; la sucursal,branch office
+sucursal; la sucursal,branch (office)
 sede; la sede,headquarters
 rendimiento; el rendimiento,performance; output
 productividad; la productividad,productivity
@@ -1083,7 +1083,7 @@ cooperación; la cooperación,cooperation
 carga; la carga,load; burden
 calendario; el calendario,calendar
 agenda; la agenda,planner; agenda
-convenio; el convenio,agreement; collective deal
+convenio; el convenio,(collective) agreement
 sanidad; la sanidad,healthcare; public health
 sistema sanitario; el sistema sanitario,health system
 seguro médico; el seguro médico,health insurance
@@ -1159,8 +1159,8 @@ de todas formas,in any case
 aun así,even so
 asimismo,likewise
 por otro lado,on the other hand
-por un lado,on one hand
-por otra parte,moreover; besides
+por un lado,on (the) one hand
+por otra parte,on the other hand; moreover; besides
 en primer lugar,firstly
 en segundo lugar,secondly
 en definitiva,in short

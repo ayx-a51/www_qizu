@@ -306,7 +306,7 @@ Feiertag; der Feiertag,public holiday
 Geburtstag; der Geburtstag,birthday
 Datum; das Datum,date
 Jahreszeit; die Jahreszeit,season
-übermorgen,day after tomorrow
+übermorgen,(the) day after tomorrow
 gerade,just now; straight
 damals,back then
 endlich,finally; at last
@@ -334,7 +334,7 @@ Bevölkerung; die Bevölkerung,population
 Volk; das Volk,people; nation
 Grund; der Grund,reason; ground
 Ursache; die Ursache,cause
-Folge; die Folge,consequence; sequel
+Folge; die Folge,consequence; episode
 Sinn; der Sinn,sense; meaning
 Bedeutung; die Bedeutung,meaning
 Meinung; die Meinung,opinion
@@ -568,7 +568,7 @@ deutlich,clear; distinct
 genau,exact; precise
 ungefähr,approximate; roughly
 normal,normal
-besonders,especially; special
+besonders,especially; particularly
 gewöhnlich,usual; ordinary
 ähnlich,similar
 aufmerksam,attentive
@@ -638,7 +638,7 @@ bevor,before
 nachdem,after
 kein Problem,no problem
 zum Beispiel,for example
-auf jeden Fall,in any case
+auf jeden Fall,definitely; in any case
 auf keinen Fall,no way; by no means
 zum Glück,luckily
 es tut mir leid,I am sorry

@@ -175,8 +175,8 @@ hiver; l'hiver; un hiver,winter
 jour; le jour,day
 semaine; la semaine,week
 mois; le mois,month
-année; l'année; une année,year
-an; l'an; un an,year
+année; l'année; une année,year (the whole duration)
+an; l'an; un an,year (after a number)
 heure; l'heure; une heure,hour; time (clock)
 minute; la minute,minute
 matin; le matin,morning

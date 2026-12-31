@@ -4,12 +4,12 @@ Japanese,Kana,English
 見地,けんち,point of view
 現地,げんち,actual place; local
 限定,げんてい,limit; restriction
-原点,げんてん,origin (coordinates starting point)
+原点,げんてん,origin (of coordinates); starting point
 原典,げんてん,original; source
 原爆,げんばく,atomic bomb
 原文,げんぶん,the text; original
 厳密,げんみつ,strict; close
-賢明,けんめい,wisdom; intelligence; prudence
+賢明,けんめい,wise; sensible; prudent; wisdom
 倹約,けんやく,thrift; economy; frugality
 原油,げんゆ,crude oil
 兼用,けんよう,multi-use; combined use
@@ -64,7 +64,7 @@ Japanese,Kana,English
 購買,こうばい,purchase; buy
 好評,こうひょう,popularity; favorable reputation
 交付,こうふ,delivering; furnishing (with copies)
-公募,こうぼ,public appeal; public contribution
+公募,こうぼ,public recruitment; open call (for applicants)
 巧妙,こうみょう,ingenious; skillful; clever
 公用,こうよう,government business; public use; public expense
 小売,こうり,retail
@@ -95,7 +95,7 @@ Japanese,Kana,English
 試みる,こころみる,to try; to test
 快い,こころよい,pleasant; agreeable
 誤差,ごさ,error
-ございます (かん),ございます (かん),to be (polite to exist)
+ございます (かん),ございます (かん),to be (polite); to exist
 孤児,こじ,orphan
 こじれる,こじれる,to get complicated; to grow worse
 こす (みずを～),こす (みずを～),to strain; to filter
@@ -106,27 +106,27 @@ Japanese,Kana,English
 こたつ,こたつ,table with heater; (originally) charcoal brazier in a floor well
 こだわる,こだわる,to fuss over; to be particular about
 誇張,こちょう,exaggeration
-こつ (をつかむ),こつ (をつかむ),secret; trick; hang
+こつ (をつかむ),こつ (をつかむ),knack; trick; secret
 滑稽,こっけい,funny; humorous; comical
 国交,こっこう,diplomatic relations
 骨董品,こっとうひん,curio
-固定,こてい,fixation; fixing (e.g. salary capital)
+固定,こてい,fixation; fixing (e.g. of a salary or capital)
 事柄,ことがら,matter; thing; affair; circumstance
 孤独,こどく,isolation; loneliness; solitude
 ことごとく,ことごとく,altogether; entirely
-言付け,ことづけ,to leave a message
+言付け,ことづけ,message (left with someone)
 殊に,ことに,especially; above all
 粉々,こなごな,in very small pieces
 好ましい,このましい,nice; likable; desirable
 碁盤,ごばん,Go board
-個別,こべつ,particular case
+個別,こべつ,individual; separate
 ごまかす,ごまかす,to deceive; to falsify; to misrepresent
-細やか,こまやか,meager; modest
+細やか,こまやか,tender; attentive; detailed
 コマーシャル,コマーシャル,a commercial
 込める,こめる,to include; to put into
 コメント,コメント,comment
 籠もる,こもる,to seclude oneself; to be confined in
-固有,こゆう,characteristic; tradition; peculiar
+固有,こゆう,characteristic; inherent; peculiar
 暦,こよみ,calendar; almanac
 凝らす,こらす,to concentrate; to devote; to peer into
 ごらんなさい (かん),ごらんなさい (かん),look; (please) try to do
@@ -165,7 +165,7 @@ Japanese,Kana,English
 栽培,さいばい,cultivation
 再発,さいはつ,return; relapse; reoccurrence
 細胞,さいぼう,cell
-採用,さいよう,use; adopt
+採用,さいよう,adoption; employment; hiring
 遮る,さえぎる,to interrupt; to intercept; to obstruct
 さえずる,さえずる,to sing; to chirp; to twitter
 冴える,さえる,to be clear; to be bright; to be skillful
@@ -186,7 +186,7 @@ Japanese,Kana,English
 差し出す,さしだす,to present; to submit; to hold out
 差し支える,さしつかえる,to interfere; to hinder
 授ける,さずける,to grant; to award; to teach
-摩する,さする,to rub; to stroke
+摩る,さする,to rub; to stroke
 さぞ (さぞや。さぞかし),さぞ (さぞや。さぞかし),I am sure; certainly; no doubt
 定まる,さだまる,to become settled; to be fixed
 定める,さだめる,to decide; to determine
@@ -197,7 +197,7 @@ Japanese,Kana,English
 察する,さっする,to guess; to sense; to judge
 雑談,ざつだん,chatting; idle talk
 さっと,さっと,suddenly; smoothly
-さっぱりする,さっぱりする,to refresh
+さっぱりする,さっぱりする,to feel refreshed
 悟る,さとる,to attain enlightenment; to understand
 最中,さなか,in the middle of; midst
 座標,ざひょう,coordinates
@@ -206,7 +206,7 @@ Japanese,Kana,English
 様,さま,state; way (a person does something); Mr. or Mrs.
 寒気,さむけ,chill; shiver; cold
 侍,さむらい,samurai
-さも,さも,with gusto; with satisfaction
+さも,さも,truly; evidently; (just) as if
 作用,さよう,operation; effect; function
 さらう (こどもを～),さらう (こどもを～),to kidnap
 障る,さわる,to hinder; to interfere with; to affect
@@ -217,9 +217,9 @@ Japanese,Kana,English
 サンキュー,サンキュー,thank you
 残金,ざんきん,remaining money
 産後,さんご,postpartum; after childbirth
-残酷,ざんこく,cruelty; harshness
+残酷,ざんこく,cruel; harsh; cruelty
 産出,さんしゅつ,yield; produce
-参照,さんしょう,reference; consultation; consultation
+参照,さんしょう,reference; consultation
 参上,さんじょう,calling on; visiting
 残高,ざんだか,(bank) balance; remainder
 サンタクロース,サンタクロース,Santa Claus
@@ -233,7 +233,7 @@ Japanese,Kana,English
 仕上,しあげ,end; finishing touches
 仕上げる,しあげる,to finish up; to complete
 飼育,しいく,breeding; raising; rearing
-強いて,しいて,to dare; to insist
+強いて,しいて,by force; against one's will
 シート,シート,seat; sheet
 ジーパン,ジーパン,jeans
 仕入れる,しいれる,to lay in stock; to replenish stock; to procure
@@ -241,7 +241,7 @@ Japanese,Kana,English
 潮,しお,tide
 歯科,しか,dentistry
 自我,じが,self; ego
-自覚,じかく,self-conscious
+自覚,じかく,self-awareness; awareness; realization
 仕掛,しかけ,device; trick; mechanism
 仕掛ける,しかける,to lay; to set; to wage
 しかしながら,しかしながら,however; nevertheless
@@ -252,7 +252,7 @@ Japanese,Kana,English
 軽蔑,けいべつ,scorn; disdain
 経歴,けいれき,personal history; career
 経路,けいろ,course; route; channel
-けがらわしい,けがらわしい,filthy; unfair
+けがらわしい,けがらわしい,filthy; disgusting
 劇団,げきだん,troupe; theatrical company
 激励,げきれい,encouragement
 ゲスト,ゲスト,guest
@@ -303,7 +303,7 @@ Japanese,Kana,English
 堂々,どうどう,magnificent; grand; impressive
 尊ぶ,とうとぶ,to value; to prize; to esteem
 どうにか,どうにか,in some way or other; one way or another
-投入,とうにゅう,throw; investment; making (an electrical circuit)
+投入,とうにゅう,investment; putting in; throwing in
 導入,どうにゅう,introduction; bringing in; leading in
 当人,とうにん,the one concerned; the said person
 同封,どうふう,enclosure (e.g. in a letter)
@@ -317,7 +317,7 @@ Japanese,Kana,English
 遠ざかる,とおざかる,to go far off
 遠回り,とおまわり,detour; roundabout way
 トーン,トーン,tone
-とかく,とかく,anyhow; anyway; in any case
+とかく,とかく,apt to; tending to; this and that
 とがめる,とがめる,to blame; to rebuke
 時折,ときおり,sometimes
 とぎれる,とぎれる,to pause; to be interrupted
@@ -326,18 +326,18 @@ Japanese,Kana,English
 独裁,どくさい,dictatorship; despotism
 特産,とくさん,specialty; special product
 独自,どくじ,original; peculiar; characteristic
-特集,とくしゅう,feature (e.g. newspaper special edition report)
+特集,とくしゅう,feature (e.g. in a newspaper); special edition; special report
 独占,どくせん,monopoly
 独創,どくそう,originality
 得点,とくてん,score; points made
 特派,とくは,send specially; special envoy
-特有,とくゆう,characteristic (of peculiar (to))
+特有,とくゆう,characteristic (of); peculiar (to)
 とげ (をさす),とげ (をさす),thorn
 遂げる,とげる,to accomplish; to achieve; to carry out
 ～どころか,～どころか,rather; far from
 年頃,としごろ,age; marriageable age; adolescence
 戸締り,とじまり,closing up; locking the doors
-途上,とじょう,en/in route; half way
+途上,とじょう,on the way; en route; halfway
 土台,どだい,foundation; base; basis
 途絶える,とだえる,to stop; to cease; to come to an end
 特許,とっきょ,special permission; patent
@@ -350,10 +350,10 @@ Japanese,Kana,English
 届,とどけ,report; notification; registration
 滞る,とどこおる,to stagnate; to be delayed
 整える,ととのえる,to put in order; to arrange; to adjust; to get ready; to prepare; to raise money
-止める,とどめる,to end; to stop; to cease; to resign
+止める,とどめる,to stop; to keep; to limit (to)
 唱える,となえる,to recite; to chant; to call upon
 殿様,とのさま,feudal lord
-土俵,どひょう,arena
+土俵,どひょう,(sumo) ring; sumo arena
 扉,とびら,door; opening
 溝,どぶ,ditch; drain; gap
 徒歩,とほ,walking; going on foot
@@ -392,20 +392,20 @@ Japanese,Kana,English
 ドリル,ドリル,drill
 取り分け,とりわけ,especially; above all
 とろける,とろける,melt; to be enchanted with
-鈍感,どんかん,thickheadedness; stolidity
-とんだ,とんだ,terrible; awful; serious; absolutely not
+鈍感,どんかん,insensitive; thick-skinned; insensitivity
+とんだ,とんだ,terrible; awful; unexpected
 度忘れ,どわすれ,lapse of memory; forget for a moment
 問屋,とんや,wholesale store
 内閣,ないかく,cabinet; (government)
 乃至,ないし,from...to; between...and; or
 内緒,ないしょ,secrecy; privacy; secret
 内心,ないしん,innermost thoughts; real intention; inmost heart
-内蔵,ないぞう,internal organ; built-in
+内蔵,ないぞう,built-in; internal (e.g. memory)
 ナイター,ナイター,game under lights (e.g. baseball); night game
 内部,ないぶ,interior; inside; internal
 内乱,ないらん,civil war; domestic conflict
 内陸,ないりく,inland
-苗,なえ,rice seedling
+苗,なえ,seedling; young plant
 なおさら,なおさら,all the more; still less
 流し,ながし,sink
 長々,ながなが,long; drawn-out; very long
@@ -433,17 +433,17 @@ Japanese,Kana,English
 生温い,なまぬるい,lukewarm; halfhearted
 生身,なまみ,living flesh; flesh and blood; the quick
 鉛,なまり,lead (the metal)
-滑らか,なめらか,smoothness; glassiness
+滑らか,なめらか,smooth; smoothness
 嘗める,なめる,to lick; to experience; to make fun of
 悩ましい,なやましい,seductive; melancholy; languid
-悩ます,なやます,to bother; to harass; to molest
+悩ます,なやます,to bother; to harass; to annoy
 悩み,なやみ,trouble(s); worry; distress
 並びに,ならびに,and
-成り立つ,なりたつ,to consist of; to be practical (logical feasible viable); to be concluded; to hold true
+成り立つ,なりたつ,to consist of; to be practical; to be concluded; to hold true
 なるたけ,なるたけ,as much as possible; if possible
 慣れ,なれ,practice; experience
 馴々しい,なれなれしい,familiar; make free with
-～なんか,～なんか,in the least ~
+～なんか,～なんか,things like (~); such as (~)
 ナンセンス,ナンセンス,nonsense
 何だか,なんだか,a little; somewhat; somehow
 なんだかんだ,なんだかんだ,something or other
@@ -515,7 +515,7 @@ Japanese,Kana,English
 乗っ取る,のっとる,to capture; to occupy; to take over
 のどか,のどか,tranquil; calm; quiet
 罵る,ののしる,to speak ill of; to abuse
-延べ,のべ,futures; credit (buying); stretching; total
+延べ,のべ,total (number); aggregate
 飲み込む,のみこむ,to gulp down; to swallow deeply; to understand
 乗り込む,のりこむ,to board; to get into (a car); to march into; to enter
 刃,は,blade; sword
@@ -524,7 +524,7 @@ Japanese,Kana,English
 把握,はあく,grasp; catch; understanding
 パート,パート,part-time job
 廃棄,はいき,disposal; abandon; discarding
-配給,はいきゅう,distribution (e.g. films rice)
+配給,はいきゅう,distribution (e.g. of films or rice)
 ばい菌,ばいきん,bacteria; germ(s)
 配偶者,はいぐうしゃ,spouse
 拝啓,はいけい,-- a formal greeting used at the beginning of a letter --
@@ -569,7 +569,7 @@ Japanese,Kana,English
 稲光,いなびかり,(flash of) lightning
 祈り,いのり,prayer; supplication
 いびき,いびき,snoring
-今更,いまさら,now; again
+今更,いまさら,now (when it is too late); at this late stage
 未だ,いまだ,yet; still
 移民,いみん,emigrant; immigrant
 嫌々,いやいや,reluctantly; by no means; unwillingly
@@ -581,19 +581,19 @@ Japanese,Kana,English
 衣類,いるい,clothes; clothing; garments
 異論,いろん,different opinion; objection
 印鑑,いんかん,stamp; seal
-陰気,いんき,gloom; melancholy
+陰気,いんき,gloomy; melancholy; gloom
 隠居,いんきょ,retirement; retired person
 インターチェンジ,インターチェンジ,interchange
 インターナショナル,インターナショナル,international
 インターフォン,インターフォン,entry phone; intercom
-インテリ,インテリ,(abbr.) egghead; intelligentsia
+インテリ,インテリ,(abbr.) intellectual; intelligentsia
 インフォメーション,インフォメーション,information
 インフレ,インフレ,(abbr.) inflation
 受かる,うかる,to pass (examination)
 受け入れ,うけいれ,receiving; acceptance
 受け入れる,うけいれる,to accept; to receive
 受け継ぐ,うけつぐ,to inherit; to succeed
-受け付ける,うけつける,to be accepted; to receive (an application)
+受け付ける,うけつける,to accept; to receive (an application)
 受け止める,うけとめる,to catch; to react to; to take
 受身,うけみ,passive; passive voice
 受持ち,うけもち,charge (of something); matter in one's charge
@@ -609,7 +609,7 @@ Japanese,Kana,English
 内訳,うちわけ,the items; breakdown; classification
 写し,うつし,copy; duplicate
 訴え,うったえ,lawsuit; complaint
-うっとうしい,うっとうしい,weary; annoying
+うっとうしい,うっとうしい,gloomy; annoying; oppressive
 うつむく,うつむく,to look downward; to stoop
 空ろ,うつろ,blank; hollow; empty
 器,うつわ,bowl; vessel; container
@@ -647,18 +647,18 @@ Japanese,Kana,English
 獲物,えもの,game; spoils; trophy
 襟,えり,neck; collar
 エレガント,エレガント,elegant
-円滑,えんかつ,harmony; smoothness
+円滑,えんかつ,smooth; harmonious; smoothness
 縁側,えんがわ,veranda; porch; balcony; open corridor
 沿岸,えんがん,coast; shore
 婉曲,えんきょく,euphemistic; indirect; insinuating
-演出,えんしゅつ,production (erg. play direction)
+演出,えんしゅつ,direction (e.g. of a play); production
 エンジニア,エンジニア,engineer
 演じる,えんじる,to perform; to play (a part); to act
 演ずる,えんずる,to perform; to play (a part); to act
 沿線,えんせん,along railway line
 縁談,えんだん,marriage proposal
 遠方,えんぽう,long way; distant place
-円満,えんまん,harmony; peace; smoothness
+円満,えんまん,harmonious; peaceful; harmony
 追い込む,おいこむ,to herd; to corner; to drive
 追い出す,おいだす,to expel; to drive out
 於いて,おいて,at; in; on
@@ -680,13 +680,13 @@ Japanese,Kana,English
 公,おおやけ,public
 犯す,おかす,to perpetrate; to violate
 侵す,おかす,to invade; to raid; to trespass
-臆病,おくびょう,cowardice; timidity
+臆病,おくびょう,cowardly; timid; cowardice
 遅らす,おくらす,to retard; to delay
 厳か,おごそか,majestic; dignified
 行い,おこない,conduct; behavior; action
 おごる (ゆうしょくを～),おごる (ゆうしょくを～),to give (someone) a treat
 収まる,おさまる,to settle into; to be obtained
-納まる,おさまる,to settle into; to be obtained
+納まる,おさまる,to be paid (into); to be delivered; to settle into
 治まる,おさまる,to be at peace; to calm down
 お産,おさん,(giving) birth
 押し切る,おしきる,to have one's own way
@@ -715,7 +715,7 @@ Japanese,Kana,English
 同い年,おないどし,of the same age
 自ずから,おのずから,naturally; as a matter of course
 怯える,おびえる,to become frightened
-おびただしい,おびただしい,abundantly; innumerably
+おびただしい,おびただしい,innumerable; immense; abundant
 脅かす,おびやかす,to threaten; to coerce
 帯びる,おびる,to bear; to carry; to be entrusted
 お袋,おふくろ,mother
@@ -738,11 +738,11 @@ Japanese,Kana,English
 織物,おりもの,textile; fabric
 俺,おれ,I (ego) (boastful first-person pronoun)
 愚か,おろか,foolish; stupid
-おろそか,おろそか,neglect; negligence; carelessness
-おんぶ,おんぶ,carrying on one's back (erg. Baby)
+おろそか,おろそか,negligent; careless; neglect
+おんぶ,おんぶ,carrying on one's back (e.g. a baby)
 オンライン,オンライン,on-line
 温和,おんわ,gentle; mild; moderate
-我,が～,ego
+我,が,ego; self
 カーペット,カーペット,carpet
 ～界,～かい,world; circle; kingdom
 ～街,～がい,town
@@ -755,7 +755,7 @@ Japanese,Kana,English
 階級,かいきゅう,class; rank; grade
 海峡,かいきょう,channel
 会見,かいけん,interview; conference
-介護,かいご,nursing
+介護,かいご,nursing (care); care (for the elderly or sick); caregiving
 開催,かいさい,holding a meeting; open an exhibition
 回収,かいしゅう,collection; recovery
 改修,かいしゅう,repair; improvement
@@ -793,7 +793,7 @@ Japanese,Kana,English
 顔付き,かおつき,facial expression
 課外,かがい,extracurricular
 掲げる,かかげる,to hoist; to fly (a sail); to float (a flag)
-かかと,かかと,shoe heel
+かかと,かかと,heel (of a foot or shoe)
 書き取る,かきとる,to write down; to take dictation
 掻き回す,かきまわす,to stir up; to churn; to disturb
 かく (はじを),かく (はじを),to humiliate oneself
@@ -810,7 +810,7 @@ Japanese,Kana,English
 確定,かくてい,fixed; decision
 カクテル,カクテル,cocktail
 獲得,かくとく,acquisition; possession
-楽譜,がくふ,score (music sheet music)
+楽譜,がくふ,score; sheet music
 確保,かくほ,guarantee; insure; secure
 革命,かくめい,revolution
 確立,かくりつ,establishment
@@ -829,7 +829,7 @@ Japanese,Kana,English
 頭,かしら,head; chief
 微か,かすか,faint; dim; weak
 霞む,かすむ,to grow hazy; to be misty
-擦る,かする,to rub; to chafe
+擦る,かする,to graze; to brush against
 火星,かせい,Mars
 化石,かせき,fossil; petrifaction; fossilization
 河川,かせん,rivers
@@ -855,12 +855,12 @@ Japanese,Kana,English
 合併,がっぺい,combination; amalgamation; merger
 カテゴリー,カテゴリー,category
 叶う,かなう,to come true
-叶える,かなえる,to grant (request wish)
+叶える,かなえる,to grant (a request or wish)
 金槌,かなづち,(iron) hammer
 かなわない,かなわない,be beyond one's power; be unable
 加入,かにゅう,becoming a member; admission
 予て,かねて,previously; already; lately
-庇う,かばう,to protect someone; to&nbsp; &nbsp; cover up for someone
+庇う,かばう,to protect someone; to cover up for someone
 株式,かぶしき,stock
 かぶれる,かぶれる,to react to; to be influenced by
 花粉,かふん,pollen
@@ -878,9 +878,9 @@ Japanese,Kana,English
 ガレージ,ガレージ,garage (at house)
 過労,かろう,overwork; strain
 かろうじて,かろうじて,barely; narrowly
-交す,かわす,to exchange
-代る代る,かわるがわる,alternately
-簡易,かんい,simplicity; easiness; quasi-
+交わす,かわす,to exchange
+代わる代わる,かわるがわる,alternately
+簡易,かんい,simple; easy; simplicity
 灌漑,かんがい,irrigation
 眼科,がんか,ophthalmology
 眼球,がんきゅう,eyeball
@@ -889,7 +889,7 @@ Japanese,Kana,English
 還元,かんげん,resolution; reduction; return
 看護,かんご,nursing
 漢語,かんご,Chinese word; Sino-Japanese word
-頑固,がんこ,stubbornness; obstinacy
+頑固,がんこ,stubborn; obstinate; stubbornness
 勧告,かんこく,advice; counsel
 換算,かんさん,conversion; change; exchange
 監視,かんし,observation; guarding; surveillance
@@ -908,7 +908,7 @@ Japanese,Kana,English
 簡素,かんそ,simplicity; plain
 観点,かんてん,point of view
 感度,かんど,sensitivity; severity (quake)
-カンニング,カンニング,cunning; cheat
+カンニング,カンニング,cheating (in an exam)
 元年,がんねん,first year (of a specific reign)
 幹部,かんぶ,management; executive
 完ぺき,かんぺき,perfection; completeness; flawless
@@ -916,10 +916,10 @@ Japanese,Kana,English
 感無量,かんむりょう,deep feeling; filled with emotion
 勧誘,かんゆう,invitation; canvassing; inducement
 関与,かんよ,participation; taking part in
-寛容,かんよう,forbearance; tolerance; generosity; involvement
+寛容,かんよう,tolerant; generous; tolerance
 元来,がんらい,originally; naturally
 観覧,かんらん,viewing
-慣例,かんれい,custom; precedent; of convention
+慣例,かんれい,custom; precedent; convention
 還暦,かんれき,60th birthday
 貫禄,かんろく,presence; dignity
 緩和,かんわ,relief; mitigation
@@ -940,7 +940,7 @@ Japanese,Kana,English
 議決,ぎけつ,resolution; decision; vote
 棄権,きけん,abstain from voting; renunciation of a right
 既婚,きこん,married
-気障,きざ,affectation; conceit; snobbery
+気障,きざ,affected; pretentious; affectation
 記載,きさい,mention; entry
 兆,きざし,sign; omen; indication
 気質,きしつ,character; trait; temperament
@@ -958,7 +958,7 @@ Japanese,Kana,English
 貴族,きぞく,noble; aristocrat
 議題,ぎだい,topic of discussion; agenda
 鍛える,きたえる,to forge; to train; to discipline
-気立て,きだて,good-natured; kind-hearted
+気立て,きだて,disposition; nature; temperament
 来る,きたる,to come; to approach
 きちっと,きちっと,exactly; perfectly
 几帳面,きちょうめん,methodical; punctual; steady
@@ -976,7 +976,7 @@ Japanese,Kana,English
 規模,きぼ,scale; scope; plan; structure
 気まぐれ,きまぐれ,whim; caprice; uneven temper
 生真面目,きまじめ,serious; sincerity
-期末,きまつ,(end of the season or term)
+期末,きまつ,end of (the) term; end of (the) period
 きまりわるい,きまりわるい,feeling awkward; being ashamed
 記名,きめい,signature; register
 規約,きやく,agreement; rules; code
@@ -1052,7 +1052,7 @@ Japanese,Kana,English
 近郊,きんこう,suburbs; outskirts
 均衡,きんこう,equilibrium; balance
 禁じる,きんじる,to prohibit
-勤勉,きんべん,industry; diligence
+勤勉,きんべん,diligent; hard-working; diligence
 吟味,ぎんみ,examination; careful investigation
 勤務,きんむ,service; duty; work
 禁物,きんもつ,taboo; forbidden thing
@@ -1065,7 +1065,7 @@ Japanese,Kana,English
 区間,くかん,section
 茎,くき,stalk
 区切り,くぎり,an end; a stop; punctuation
-くぐる,くぐる,to pass through; to go around
+くぐる,くぐる,to pass under; to pass through; to go through
 くじ (～をひく),くじ (～をひく),lottery; lot
 くじびき,くじびき,lottery; drawn lot
 くすぐったい,くすぐったい,ticklish
@@ -1078,7 +1078,7 @@ Japanese,Kana,English
 屈折,くっせつ,bending; indentation; refraction
 ぐっと,ぐっと,firmly; fast; more
 首飾り,くびかざり,necklace
-首輪,くびわ,necklace; choker
+首輪,くびわ,collar (for a dog or cat); choker
 組み込む,くみこむ,to insert; to include; to cut in (printing)
 組み合わせる,くみあわせる,to join together; to combine; to join up
 蔵,くら,warehouse; cellar
@@ -1121,7 +1121,7 @@ Japanese,Kana,English
 転じる,てんじる,to turn; to shift
 転ずる,てんずる,to turn; to shift
 天体,てんたい,heavenly body
-伝達,でんたつ,transmission (e.g. news communication delivery)
+伝達,でんたつ,transmission (e.g. of news); communication
 天地,てんち,heaven and earth; the universe
 てんで,てんで,(not) at all; altogether; entirely
 転任,てんにん,change of post
@@ -1129,7 +1129,7 @@ Japanese,Kana,English
 伝来,でんらい,ancestral; hereditary; imported
 転落,てんらく,fall; degradation
 問い合わせる,といあわせる,to inquire; to seek information
-当～,とう～,Our ~ (e.g. Hotel plane etc.)
+当～,とう～,our (~); this (~)
 胴,どう,trunk; body; frame
 同意,どうい,agreement; consent; same meaning
 動員,どういん,mobilization
@@ -1145,7 +1145,7 @@ Japanese,Kana,English
 動向,どうこう,trend; tendency; movement; attitude
 投資,とうし,investment
 同情,どうじょう,sympathy; compassion; sympathize
-道場,どうじょう,(arch) dojo; hall used for martial arts training; mandala
+道場,どうじょう,dojo; hall used for martial arts training
 統制,とうせい,regulation; control
 当選,とうせん,being elected; winning the prize
 逃走,とうそう,flight; desertion; escape
@@ -1184,7 +1184,7 @@ Japanese,Kana,English
 子息,しそく,(hon.) son
 持続,じぞく,continuation; endurance
 自尊心,じそんしん,self-respect; conceit
-慕う,したう,to yearn to adore
+慕う,したう,to yearn (for); to adore
 下心,したごころ,secret intention; motive
 下地,したじ,groundwork; foundation
 親しむ,したしむ,to be intimate with; to befriend
@@ -1201,7 +1201,7 @@ Japanese,Kana,English
 上がり,あがり,ascent; income; completion; stop
 諦め,あきらめ,resignation; reconciliation; consolation
 アクセル,アクセル,(abbr.) accelerator
-あくどい,あくどい,gaudy vicious
+あくどい,あくどい,gaudy; vicious
 顎,あご,chin
 憧れ,あこがれ,yearning; longing; aspiration
 麻,あさ,hemp
@@ -1210,7 +1210,7 @@ Japanese,Kana,English
 欺く,あざむく,to deceive
 鮮やか,あざやか,vivid; clear
 嘲笑う,あざわらう,to sneer at; to ridicule
-悪しからず,あしからず,don't take me wrong; but...; I'm sorry
+悪しからず,あしからず,don't take me wrong; no offense; I'm sorry
 味わい,あじわい,flavor; relish
 焦る,あせる,to be in a hurry; to be impatient
 あせる (いろが～),あせる,to fade; to discolor
@@ -1218,7 +1218,7 @@ Japanese,Kana,English
 値する,あたいする,to be worth; to deserve
 悪化,あっか,deterioration; worsen
 扱い,あつかい,treatment; service
-呆気ない,あっけない,not enough; too quick (short long etc.)
+呆気ない,あっけない,not enough; too short; too quick
 あっさり,あっさり,easily; readily; quickly
 斡旋,あっせん,kind offices; mediation
 圧倒,あっとう,overwhelm; overpower
@@ -1226,12 +1226,12 @@ Japanese,Kana,English
 あつらえる,あつらえる,to give an order; to place an order
 圧力,あつりょく,stress; pressure
 当て,あて,expectations; depend
-～宛,～あて,for…(e.g. In a letter)
+～宛,～あて,for (~); addressed to (~)
 当て字,あてじ,phonetic-equivalent character; substitute character
 跡継ぎ,あとつぎ,heir; successor
 後回し,あとまわし,putting off; postponing
 油絵,あぶらえ,oil painting
-アプローチ,アプローチ,approach (in golf)
+アプローチ,アプローチ,approach
 あべこべ,あべこべ,contrary; opposite; inverse
 甘える,あまえる,to behave like a spoiled child; to fawn on
 雨具,あまぐ,rain gear
@@ -1256,7 +1256,7 @@ Japanese,Kana,English
 ありのまま,ありのまま,the truth; as it is; frankly
 ありふれる,ありふれる,common; ordinary; routine
 アルカリ,アルカリ,alkali
-アルミ,アルミ,aluminum (Al aluminum)
+アルミ,アルミ,aluminum; aluminium
 アワー,アワー,hour
 合わす,あわす,to join together; to face; to unite
 ～合せ,～あわせ,in all
@@ -1269,13 +1269,13 @@ Japanese,Kana,English
 案の定,あんのじょう,sure enough; as usual
 いい加減,いいかげん,random; irresponsible
 言い訳,いいわけ,excuse; explanation
-イェス,イェス,yes; Jesus
+イエス,イエス,yes; Jesus
 家出,いえで,running away from home
 生かす,いかす,to keep something alive; to make use of
 いかに,いかに,how; in what way
 いかにも,いかにも,truly (same as 実に (じつに))
 異議,いぎ,objection; dissent; protest
-生き甲斐,いきがい,something one lives for; very important
+生き甲斐,いきがい,something one lives for; purpose in life
 行き違い,いきちがい,misunderstanding; disagreement
 意気込む,いきごむ,to be enthusiastic about
 育成,いくせい,rearing; training; cultivation
@@ -1312,11 +1312,11 @@ Japanese,Kana,English
 ～証,～しょう,proof; certificate
 ～嬢,～じょう,young woman
 上位,じょうい,superior; higher order
-上演,じょうえん,art performance
+上演,じょうえん,performance (of a play); staging
 城下,じょうか,land near the castle
 消去,しょうきょ,elimination; erasing
 上空,じょうくう,sky; high-altitude sky; upper air
-衝撃,しょうげき,shock; crash; impact; ballistic
+衝撃,しょうげき,shock; crash; impact
 証言,しょうげん,evidence; testimony
 証拠,しょうこ,evidence; proof
 照合,しょうごう,check; verification
@@ -1344,7 +1344,7 @@ Japanese,Kana,English
 職員,しょくいん,staff member; personnel
 植民地,しょくみんち,colony
 職務,しょくむ,professional duties
-諸君,しょくん,Gentlemen!; Ladies!
+諸君,しょくん,ladies and gentlemen; gentlemen; everyone
 助言,じょげん,advice; suggestion
 徐行,じょこう,going slowly
 所在,しょざい,whereabouts
@@ -1378,9 +1378,9 @@ Japanese,Kana,English
 信者,しんじゃ,believer; devotee
 真珠,しんじゅ,pearl
 進出,しんしゅつ,advancement
-心情,しんじょう,mentality
+心情,しんじょう,feelings; sentiment
 新人,しんじん,new face; newcomer
-神聖,しんせい,holiness; sacredness; dignity
+神聖,しんせい,sacred; holy; holiness
 親善,しんぜん,friendship
 真相,しんそう,truth; real situation
 迅速,じんそく,quick; fast; prompt
@@ -1422,7 +1422,7 @@ Japanese,Kana,English
 ストライキ,ストライキ,strike
 スト,スト,(abbr.) strike
 ストロー,ストロー,straw
-ストロボ,ストロボ,stroboscope (literally: strobo strobe lamp stroboscopic lamp)
+ストロボ,ストロボ,strobe light; (camera) flash; stroboscope
 すばしこい,すばしこい,nimble; smart; quick
 素早い,すばやい,fast; quick
 ずばり,ずばり,decisively; unreservedly; frankly
@@ -1456,7 +1456,7 @@ Japanese,Kana,English
 誠実,せいじつ,sincere; honest; faithful
 成熟,せいじゅく,maturity; ripeness
 青春,せいしゅん,youth; springtime of life; adolescent
-清純,せいじゅん,purity; innocence
+清純,せいじゅん,pure; innocent; purity
 聖書,せいしょ,Bible
 正常,せいじょう,normalcy; normality; normal
 制する,せいする,to control; to command
@@ -1503,14 +1503,14 @@ Japanese,Kana,English
 セレモニー,セレモニー,ceremony
 世論,せろん,public opinion
 先,せん,priority; precedence; previous
-繊維,せんい,fiber; fiber; textile
+繊維,せんい,fiber; textile
 全快,ぜんかい,complete recovery of health
 宣教,せんきょう,religious mission
 宣言,せんげん,declaration; proclamation; announcement
 戦災,せんさい,war damage
 専修,せんしゅう,specialization
 戦術,せんじゅつ,tactics
-センス,センス,sense (for music style tact etc.)
+センス,センス,sense (e.g. for music or style); taste
 潜水,せんすい,diving
 全盛,ぜんせい,height of prosperity
 先代,せんだい,family predecessor; previous age; previous generation
@@ -1525,20 +1525,20 @@ Japanese,Kana,English
 全滅,ぜんめつ,annihilation
 専用,せんよう,exclusive use; personal use
 占領,せんりょう,occupation; possession; have a room to oneself
-善良,ぜんりょう,goodness; excellence; virtue
+善良,ぜんりょう,good; virtuous; goodness
 戦力,せんりょく,war potential
 前例,ぜんれい,precedent
-相応,そうおう,suitability; fitness
+相応,そうおう,suitable; fitting; suitability
 総会,そうかい,general meeting
-創刊,そうかん,launching (e.g. newspaper first issue)
+創刊,そうかん,launching (e.g. of a newspaper); first issue
 雑木,ぞうき,various kinds of small trees; assorted trees
 早急,そうきゅう,urgent
 早急,さっきゅう,urgent
 増強,ぞうきょう,reinforce; increase
 送金,そうきん,remittance; sending money
-走行,そうこう,running a wheeled vehicle (e.g. car traveling)
+走行,そうこう,running (of a vehicle); traveling
 総合,そうごう,synthesis; generalization
-捜索,そうさく,search (esp. for someone or something missing investigation)
+捜索,そうさく,search (esp. for someone or something missing); investigation
 蔵相,ぞうしょう,Minister of Finance
 装飾,そうしょく,ornament
 増進,ぞうしん,promoting; increase; advance
@@ -1550,14 +1550,14 @@ Japanese,Kana,English
 装備,そうび,equipment
 創立,そうりつ,establishment; founding
 添える,そえる,to add to; to attach; to accompany
-ソース,ソース,source
+ソース,ソース,sauce; source
 即座に,そくざに,immediately; right away
 促進,そくしん,promotion; acceleration; encouragement
 即する,そくする,to conform to; to agree with; to be adapted to
 束縛,そくばく,restraint; restriction; confinement
 側面,そくめん,side; sidelight; lateral
-損う,そこなう,to harm; to hurt
-そこら,そこら,everywhere; somewhere
+損なう,そこなう,to harm; to hurt
+そこら,そこら,around there; that area
 素材,そざい,raw materials; subject matter
 阻止,そし,obstruction; check; hindrance
 訴訟,そしょう,litigation; lawsuit
@@ -1570,7 +1570,7 @@ Japanese,Kana,English
 備わる,そなわる,to be furnished with
 具わる,そなわる,to be furnished with
 聳える,そびえる,to rise; to tower; to soar
-素朴,そぼく,simplicity; artlessness; naivety
+素朴,そぼく,simple; unsophisticated; simplicity
 背く,そむく,to run counter to; to go against
 染まる,そまる,to be dyed
 染める,そめる,to dye; to color
@@ -1607,7 +1607,7 @@ Japanese,Kana,English
 滞納,たいのう,non-payment; default
 対比,たいひ,contrast; comparison
 タイピスト,タイピスト,typist
-大部,たいぶ,most (e.g. most part greater fairly a good deal much)
+大部,たいぶ,voluminous (of a book); lengthy; greater part; most
 大便,だいべん,feces
 代弁,だいべん,speak for another
 待望,たいぼう,long-expected; waiting
@@ -1629,7 +1629,7 @@ Japanese,Kana,English
 焚火,たきび,(open) fire
 妥協,だきょう,compromise; giving in
 たくましい,たくましい,burly; strong; sturdy
-巧み,たくみ,skill; cleverness
+巧み,たくみ,skillful; clever; skill
 丈,たけ,length; height
 打撃,だげき,blow; damage; batting (baseball)
 妥結,だけつ,agreement
@@ -1665,7 +1665,7 @@ Japanese,Kana,English
 賜る,たまわる,to grant; to bestow
 保つ,たもつ,to keep; to preserve; to sustain
 たやすい,たやすい,easy; simple; light
-多様,たよう,diversity; variety
+多様,たよう,diverse; various; diversity
 だるい,だるい,sluggish; feel heavy (tired); languid
 弛み,たるみ,slack; slackening
 弛む,たるむ,to slacken; to loosen; to relax
@@ -1683,7 +1683,7 @@ Japanese,Kana,English
 断然,だんぜん,firmly; absolutely; definitely
 炭素,たんそ,carbon (C)
 短大,たんだい,junior college
-単調,たんちょう,monotony; monotone; dullness
+単調,たんちょう,monotonous; dull; monotony
 単独,たんどく,sole; single
 旦那,だんな,master (of house); husband (informal)
 短波,たんぱ,short wave
@@ -1705,8 +1705,8 @@ Japanese,Kana,English
 秩序,ちつじょ,order; regularity
 窒息,ちっそく,suffocation
 知的,ちてき,intellectual
-着手,ちゃくしゅ,embarkation; launch
-着色,ちゃくしょく,coloring; coloring
+着手,ちゃくしゅ,start (of work); commencement
+着色,ちゃくしょく,coloring
 着席,ちゃくせき,sit down; seat
 着目,ちゃくもく,attention
 着陸,ちゃくりく,landing; touch down
@@ -1738,7 +1738,7 @@ Japanese,Kana,English
 聴診器,ちょうしんき,stethoscope
 調停,ちょうてい,arbitration; conciliation; mediation
 重複,ちょうふく,duplication; repetition; overlapping; redundancy
-長編,ちょうへん,long (e.g. novel film)
+長編,ちょうへん,long novel; full-length novel; feature-length film; long (work)
 重宝,ちょうほう,convenient; useful
 調理,ちょうり,cooking
 調和,ちょうわ,harmony
@@ -1783,15 +1783,15 @@ Japanese,Kana,English
 筒,つつ,pipe; tube
 突く,つつく,to thrust; to strike; to attack; to poke; to nudge; to pick at
 突っ突く,つっつく,to prompt someone
-謹む,つつしむ,to be careful; to be chaste or discreet
+慎む,つつしむ,to be careful; to be chaste or discreet
 突っ張る,つっぱる,to become stiff; to prop up; to insist on
 務まる,つとまる,be equal; be fit
 勤め先,つとめさき,place of work
-努めて,つとめて,make an effort!; work hard!
+努めて,つとめて,as much as possible; making an effort
 津波,つなみ,tsunami; tidal wave
 つねる,つねる,to pinch
 角,つの,horn
-募る,つのる,to invite; to solicit help; participation; etc
+募る,つのる,to invite; to solicit (help or participation); to grow stronger
 唾,つば,saliva; spit; sputum
 呟く,つぶやく,to mutter; to murmur
 つぶら,つぶら,round; rotund
@@ -1809,21 +1809,21 @@ Japanese,Kana,English
 提携,ていけい,cooperation; tie-up; joint business
 体裁,ていさい,decency; style; form; appearance
 提示,ていじ,presentation; exhibit; suggest; citation
-ティシュペーパー,ティシュペーパー,tissue
+ティッシュペーパー,ティッシュペーパー,tissue
 定食,ていしょく,fixed-price lunch; set meal; dinner
 訂正,ていせい,correction; revision
 停滞,ていたい,stagnation; tie-up; congestion; retention
 邸宅,ていたく,mansion; residence
 定年,ていねん,retirement age
 堤防,ていぼう,bank; weir
-手遅れ,ておくれ,being (too); belated treatment
+手遅れ,ておくれ,too late; being too late; belated treatment
 でかい,でかい,huge
 手掛かり,てがかり,hint; clue; key
 手掛ける,てがける,to handle; to manage; to work with
 手数,てかず,trouble; labor; handling
 手軽,てがる,easy; simple; cheap
 適応,てきおう,adaptation; accommodation; conformity
-適宜,てきぎ,suitability
+適宜,てきぎ,as appropriate; suitable; suitability
 適性,てきせい,aptitude
 できもの,できもの,boil; rash
 手際,てぎわ,performance; skill; tact
@@ -1839,7 +1839,7 @@ Japanese,Kana,English
 徹する,てっする,to devote oneself; to believe in
 てっぺん,てっぺん,top; summit; apex
 鉄棒,てつぼう,iron rod; crowbar; horizontal bar (gymnastics)
-出直し,でなおし,adjustment; touch up
+出直し,でなおし,fresh start; starting over
 掌,てのひら,the palm
 手配,てはい,arrangement; search (by police)
 手筈,てはず,arrangement; plan; program
@@ -1884,7 +1884,7 @@ Japanese,Kana,English
 詫び,わび,apology
 和文,わぶん,Japanese text; sentence in Japanese
 藁,わら,straw
-～割,～わり,~ percent
+～割,～わり,(~) tenths; ten percent; one tenth
 割当,わりあて,allotment; allocation; quota
 割込む,わりこむ,to cut in; to disturb
 悪者,わるもの,bad fellow; rascal
@@ -1907,11 +1907,11 @@ Japanese,Kana,English
 化ける,ばける,to disguise; to take the form of
 派遣,はけん,dispatch; send
 恥,はじ,shame; embarrassment
-弾く,はじく,to play (piano guitar)
+弾く,はじく,to flip; to flick; to repel (water)
 パジャマ,パジャマ,pajamas
 恥じらう,はじらう,to feel shy; to be bashful; to blush
 恥じる,はじる,to feel ashamed
-橋渡し,はしわたし,bridge building'; mediation
+橋渡し,はしわたし,bridge building; mediation
 弾む,はずむ,to bounce; to be encouraged; to splurge on
 破損,はそん,damage
 叩く,はたく,to strike; to clap; to dust; to beat
@@ -1929,7 +1929,7 @@ Japanese,Kana,English
 仕立てる,したてる,to tailor; to make; to prepare
 下取り,したどり,trade in; part exchange
 下火,したび,burning low; waning; declining
-実,じつ,fruit; good result
+実,じつ,truth; reality; sincerity
 実家,じっか,(one's parents') home
 失格,しっかく,disqualification; elimination; incapacity (legal)
 質疑,しつぎ,question
@@ -1940,7 +1940,7 @@ Japanese,Kana,English
 躾,しつけ,discipline; training
 躾ける,しつける,to discipline; to teach manners
 実践,じっせん,practice; put into practice
-質素,しっそ,simplicity; modesty; frugality
+質素,しっそ,simple; frugal; simplicity
 実態,じったい,truth; fact
 失調,しっちょう,lack of harmony; imbalance
 嫉妬,しっと,jealousy
@@ -1966,7 +1966,7 @@ Japanese,Kana,English
 使命,しめい,mission; errand; message
 地元,じもと,local
 視野,しや,field of vision; outlook
-弱,じゃく,delicate; supple
+弱,じゃく,weak; a little less than
 社交,しゃこう,social life
 ジャズ,ジャズ,jazz
 謝絶,しゃぜつ,refusal
@@ -1994,7 +1994,7 @@ Japanese,Kana,English
 襲撃,しゅうげき,attack; charge; raid
 収支,しゅうし,income and expenditure
 終始,しゅうし,from beginning to end; consistent(ly)
-修士,しゅうし,Masters degree program
+修士,しゅうし,master's (degree)
 従事,じゅうじ,engaging; pursuing; following
 終日,しゅうじつ,all day
 充実,じゅうじつ,fullness; perfection
@@ -2023,7 +2023,7 @@ Japanese,Kana,English
 主人公,しゅじんこう,protagonist
 主体,しゅたい,subject; main constituent
 主題,しゅだい,subject; theme; motif
-出演,しゅつえん,leading performer; stage appearance
+出演,しゅつえん,appearance (in a show or film); performance
 出血,しゅっけつ,bleeding
 出現,しゅつげん,appearance; arrival
 出産,しゅっさん,childbirth
@@ -2040,7 +2040,7 @@ Japanese,Kana,English
 貧弱,ひんじゃく,poor; meager; insubstantial
 品種,ひんしゅ,breed; type; variety
 ヒント,ヒント,hint
-頻繁,ひんぱん,frequency
+頻繁,ひんぱん,frequent; frequency
 貧乏,びんぼう,poverty; destitute; poor
 ファイト,ファイト,fight
 ファイル,ファイル,file; portfolio
@@ -2078,7 +2078,7 @@ Japanese,Kana,English
 不順,ふじゅん,irregularity; unseasonableness
 負傷,ふしょう,injury; wound
 侮辱,ぶじょく,insult; contempt; slight
-不審,ふしん,suspicious; doubt; infidelity
+不審,ふしん,suspicious; doubtful; doubt
 不振,ふしん,dullness; slump; stagnation
 武装,ぶそう,arms; armament; armed
 札,ふだ,token; label; ticket; card; charm; talisman
@@ -2094,7 +2094,7 @@ Japanese,Kana,English
 沸騰,ふっとう,boiling; seething
 不当,ふとう,injustice; impropriety; unfair
 不動産,ふどうさん,real estate
-無難,ぶなん,safety; security
+無難,ぶなん,safe; passable; acceptable
 赴任,ふにん,(proceeding to) new appointment
 腐敗,ふはい,decay; depravity
 不評,ふひょう,bad reputation; disgrace; unpopularity
@@ -2116,7 +2116,7 @@ Japanese,Kana,English
 震わせる,ふるわせる,to be shaking; to be trembling
 無礼,ぶれい,impolite; rude
 付録,ふろく,appendix; supplement
-フロント,フロント,front
+フロント,フロント,front desk; reception; front
 憤慨,ふんがい,indignation; resentment
 文化財,ぶんかざい,cultural assets; cultural property
 分業,ぶんぎょう,division of labor; specialization; assembly-line production
@@ -2136,8 +2136,8 @@ Japanese,Kana,English
 分離,ぶんり,separation; detachment; segregation
 分裂,ぶんれつ,split; division; break up
 ペア,ペア,pair; pear
-兵器,へいき,arms; weapons; ordinance
-閉口,へいこう,shut mouth
+兵器,へいき,arms; weapons; ordnance
+閉口,へいこう,being at a loss; being fed up; being annoyed
 閉鎖,へいさ,closing; closure; shutdown
 兵士,へいし,soldier
 平常,へいじょう,normal; usual
@@ -2152,7 +2152,7 @@ Japanese,Kana,English
 縁,へり,edge
 へりくだる,へりくだる,to deprecate oneself and praise the listener
 弁解,べんかい,explanation; justification; excuse
-変革,へんかく,change; reform(the) Reformation
+変革,へんかく,change; reform; revolution
 返還,へんかん,return; restoration
 便宜,べんぎ,convenience; accommodation
 偏見,へんけん,prejudice; narrow view
@@ -2200,7 +2200,7 @@ Japanese,Kana,English
 暴力,ぼうりょく,violence
 飽和,ほうわ,saturation
 ホース,ホース,hose
-ポーズ,ポーズ,pause
+ポーズ,ポーズ,pose; pause
 ホール,ホール,hall; hole
 保温,ほおん,retaining warmth; keeping heat in; heat insulation
 捕獲,ほかく,capture; seizure
@@ -2226,7 +2226,7 @@ Japanese,Kana,English
 補足,ほそく,supplement; complement
 墓地,ぼち,cemetery; graveyard
 発作,ほっさ,fit; attack
-没収,ぼっしゅう,forfeited
+没収,ぼっしゅう,confiscation; seizure; forfeiture
 発足,ほっそく,starting; inauguration
 ポット,ポット,pot
 ほっぺた,ほっぺた,cheek
@@ -2234,7 +2234,7 @@ Japanese,Kana,English
 没落,ぼつらく,ruin; fall; collapse
 解ける,ほどける,to come untied; to come apart
 施す,ほどこす,to give; to conduct; to perform
-ほとり,ほとり,vicinity of lake; river
+ほとり,ほとり,side (of a lake or river); shore; waterside
 ぼやく,ぼやく,to grumble; to complain
 ぼやける,ぼやける,to become dim; to become blurred
 保養,ほよう,health preservation; recuperation; recreation
@@ -2242,9 +2242,9 @@ Japanese,Kana,English
 ボルト,ボルト,volt; bolt
 滅びる,ほろびる,to be ruined; to perish; to be destroyed
 滅ぼす,ほろぼす,to destroy; to overthrow; to ruin
-本格,ほんかく,propriety; full-scale
+本格,ほんかく,genuine; full-scale; serious
 本館,ほんかん,main building
-本気,ほんき,seriousness; truth; sanctity
+本気,ほんき,seriousness; earnestness; serious
 本国,ほんごく,one's own country
 本質,ほんしつ,essence; true nature; reality
 本体,ほんたい,substance; body; trunk
@@ -2284,7 +2284,7 @@ Japanese,Kana,English
 待ち遠しい,まちどおしい,looking forward to
 待ち望む,まちのぞむ,to look anxiously for; to wait eagerly for
 まちまち,まちまち,various; different
-末期,まっき,deathbed; hour of death
+末期,まっき,final stage; last period
 真っ二つ,まっぷたつ,in two equal parts
 まと,まと,mark; target
 纏まり,まとまり,conclusion; settlement; consistency
@@ -2293,7 +2293,7 @@ Japanese,Kana,English
 招き,まねき,invitation
 瞬き,まばたき,wink; twinkling (of stars); flicker (of light)
 麻痺,まひ,paralysis; palsy; numbness
-～まみれ,～まみれ,covered with (by in) ~
+～まみれ,～まみれ,covered with (~); smeared with (~)
 眉,まゆ,eyebrow
 鞠,まり,ball
 丸ごと,まるごと,in its entirety; whole; wholly
@@ -2305,7 +2305,7 @@ Japanese,Kana,English
 真ん前,まんまえ,right in front; under the nose
 真ん丸い,まんまるい,perfectly circular
 真ん円い,まんまるい,perfectly round
-～味,～み,~ cast (sense of taste)
+～味,～み,(~) taste; touch of (~)
 見合い,みあい,formal marriage interview
 見合わせる,みあわせる,to exchange glances; to postpone
 見落とす,みおとす,to overlook; to fail to notice
@@ -2324,12 +2324,12 @@ Japanese,Kana,English
 見せびらかす,みせびらかす,to show off; to flaunt
 見せ物,みせもの,show; exhibition
 溝,みぞ,ditch; drain; gutter; gap
-満たす,みたす,to satisfy; to ingratiate; to fill; to fulfill
+満たす,みたす,to satisfy; to fill; to fulfill
 乱す,みだす,to throw out of order; to disarrange; to disturb
 乱れる,みだれる,to get confused; to be disordered; to be disturbed
 未知,みち,not yet known
 身近,みぢか,near oneself; close to one; familiar
-導く,みちびく,to be guided; to be shown
+導く,みちびく,to guide; to lead
 密集,みっしゅう,crowd; close formation; dense
 密接,みっせつ,connected; close; intimate
 密度,みつど,density
@@ -2356,11 +2356,11 @@ Japanese,Kana,English
 民俗,みんぞく,folk customs
 無意味,むいみ,nonsense; no meaning
 ムード,ムード,mood
-無口,むくち,reticence
+無口,むくち,quiet; taciturn; reticent
 婿,むこ,son-in-law
 無効,むこう,invalid; no effect; unavailable
 無言,むごん,silence
-無邪気,むじゃき,innocence; simple-mindedness
+無邪気,むじゃき,innocent; naive; innocence
 むしる,むしる,to pluck; to pick; to tear
 結び,むすび,ending; conclusion; union
 結び付き,むすびつき,connection; relation
@@ -2374,7 +2374,7 @@ Japanese,Kana,English
 無茶苦茶,むちゃくちゃ,confused; jumbled; mixed up; unreasonable
 空しい,むなしい,vacant; futile; vain
 無念,むねん,chagrin; regret
-無能,むのう,inefficiency; incompetence
+無能,むのう,incompetent; incompetence
 無闇に,むやみに,unreasonably; absurdly; at random
 無用,むよう,useless; needlessness; unnecessariness
 斑,むら,unevenness; inconsistency; irregularity
@@ -2386,13 +2386,13 @@ Japanese,Kana,English
 明白,めいはく,obvious; clear
 名簿,めいぼ,register of names
 名誉,めいよ,honor; credit; prestige
-明瞭,めいりょう,clarity
+明瞭,めいりょう,clear; distinct; clarity
 明朗,めいろう,bright; clear; cheerful
 メーカー,メーカー,manufacturer
 目方,めかた,weight
 恵み,めぐみ,blessing
 恵む,めぐむ,to bless; to show mercy to
-目覚しい,めざましい,brilliant; remarkable
+目覚ましい,めざましい,brilliant; remarkable
 目覚める,めざめる,to wake up
 召す,めす,to call; to send for; to put on
 雌,めす,female (animal)
@@ -2420,7 +2420,7 @@ Japanese,Kana,English
 もがく,もがく,to struggle; to wriggle; to be impatient
 目録,もくろく,catalogue; catalog; list
 目論見,もくろみ,a plan; a scheme; intention
-模型,もけい,model; dummy; marquette
+模型,もけい,model; dummy; maquette
 模索,もさく,groping (for)
 もしかして,もしかして,perhaps; possibly
 もしくは,もしくは,or; otherwise
@@ -2437,8 +2437,8 @@ Japanese,Kana,English
 模範,もはん,model; example
 模倣,もほう,imitation; copying
 もめる,もめる,to disagree; to dispute
-股,もも,thigh; femur
-腿,もも,thigh; femur
+股,もも,thigh
+腿,もも,thigh
 催す,もよおす,to hold (a meeting); to give (a dinner)
 漏らす,もらす,to let leak; to reveal
 盛り上がる,もりあがる,to rouse; to swell; to rise
@@ -2472,7 +2472,7 @@ Japanese,Kana,English
 憂鬱,ゆううつ,depression; melancholy
 有益,ゆうえき,beneficial; profitable
 優越,ゆうえつ,supremacy; predominance; being superior to
-勇敢,ゆうかん,bravery; heroism; gallantry
+勇敢,ゆうかん,brave; heroic; bravery
 夕暮れ,ゆうぐれ,evening; (evening) twilight
 融資,ゆうし,financing; loan
 有する,ゆうする,to own; to be endowed with
@@ -2480,7 +2480,7 @@ Japanese,Kana,English
 優先,ゆうせん,preference; priority
 誘導,ゆうどう,guidance; leading; inducement
 融通,ゆうずう,adaptability; versatility; finance
-優美,ゆうび,grace; refinement; elegance
+優美,ゆうび,graceful; elegant; grace
 有望,ゆうぼう,good prospects; full of hope; promising
 遊牧,ゆうぼく,nomadism
 夕焼け,ゆうやけ,sunset
@@ -2502,7 +2502,7 @@ Japanese,Kana,English
 緩やか,ゆるやか,lenient
 要因,よういん,primary factor; main cause
 溶液,ようえき,solution
-用件,ようけん,business
+用件,ようけん,matter (to discuss); business
 養護,ようご,protection; nursing; protective care
 用紙,ようし,a form
 様式,ようしき,style; form; pattern
@@ -2524,18 +2524,18 @@ Japanese,Kana,English
 欲深い,よくふかい,greedy
 欲望,よくぼう,desire; appetite
 避ける,よける,to avoid (physical contact with); to ward off; to avert
-予言,よげん,prediction; promise; prognostication
+予言,よげん,prediction; prophecy; prognostication
 横綱,よこづな,sumo grand champion
 汚れ,よごれ,dirt; filth
-よし (かん),よし (かん),all right!
-良し,よし,all right!
+よし (かん),よし (かん),all right; OK
+良し,よし,all right; good
 善し悪し,よしあし,good or bad; merits or demerits; quality
 余所見,よそみ,looking away; looking aside
 余地,よち,place; room; margin
 よって (よりどころ),よって (よりどころ),therefore; consequently
-与党,よとう,government party; (ruling) party in power; government
+与党,よとう,ruling party; party in power; government party
 呼び止める,よびとめる,to flag down
-夜更し,よふかし,staying up late; keeping late hours
+夜更かし,よふかし,staying up late; keeping late hours
 夜更け,よふけ,late at night
 余程,よほど,very; much; to a large extent; quite
 読み上げる,よみあげる,to read out loud (and clearly); to call a roll
@@ -2584,9 +2584,9 @@ Japanese,Kana,English
 類推,るいすい,analogy
 類似,るいじ,analogous
 ルーズ,ルーズ,loose
-冷酷,れいこく,cruelty; coldheartedness; ruthless
+冷酷,れいこく,cruel; coldhearted; ruthless; cruelty
 冷蔵,れいぞう,refrigeration
-冷淡,れいたん,coolness; indifference
+冷淡,れいたん,cold; indifferent; coolness
 レース,レース,race; lace
 レギュラー,レギュラー,regular
 レッスン,レッスン,lesson
@@ -2617,7 +2617,7 @@ Japanese,Kana,English
 張り紙,はりがみ,notice; poster
 遥か,はるか,far; far-away; distant
 破裂,はれつ,explosion; rupture; break off
-腫れる,はれる,to swell (from inflammation to become swollen)
+腫れる,はれる,to swell (from inflammation); to become swollen
 繁栄,はんえい,prospering; prosperity; flourishing
 版画,はんが,art print
 ハンガー,ハンガー,(coat) hanger
@@ -2640,12 +2640,12 @@ Japanese,Kana,English
 反乱,はんらん,rebellion; revolt; uprising
 氾濫,はんらん,overflowing; flood
 美,び,beauty
-ひいては,ひいては,not only…but also; in addition to; consequently
+ひいては,ひいては,by extension; consequently; in addition
 ビールス,ビールス,virus
 控室,ひかえしつ,waiting room
 控える,ひかえる,to hold back; to make notes
 悲観,ひかん,pessimism; disappointment
-引き上げる,ひきあげる,to withdraw; to leave; to pull out
+引き上げる,ひきあげる,to pull up; to raise; to withdraw
 率いる,ひきいる,to lead; to spearhead (a group); to command (troops)
 引き起こす,ひきおこす,to cause
 引下げる,ひきさげる,to pull down; to lower; to reduce; to withdraw
@@ -2664,14 +2664,14 @@ Japanese,Kana,English
 密か,ひそか,secret; private; surreptitious
 浸す,ひたす,to soak; to dip; to drench
 ひたすら,ひたすら,nothing but; earnestly; intently
-左利き,ひだりきき,left-handedness; sake drinker; left-hander
+左利き,ひだりきき,left-handedness; left-handed; left-hander
 引っ掻く,ひっかく,to scratch
 必修,ひっしゅう,required (subject)
 びっしょり,びっしょり,wet through; drenched
 必然,ひつぜん,inevitable; necessary
 匹敵,ひってき,comparing with; rival; equal
 一息,ひといき,a breath; a pause; an effort
-人影,ひとかげ,man's shadow; soul
+人影,ひとかげ,figure (of a person); human shadow
 人柄,ひとがら,personality; character
 人気,ひとけ,sign of life
 一頃,ひところ,once; some time ago
@@ -2688,7 +2688,7 @@ Japanese,Kana,English
 火花,ひばな,spark
 ひび (かべの～),ひび (かべの～),crack; fissure; flaw
 悲鳴,ひめい,shriek; scream
-冷やかす,ひやかす,to banter; to make fun of; to jeer at; to cool; to refrigerate
+冷やかす,ひやかす,to tease; to make fun of; to jeer at; to banter
 日焼け,ひやけ,sunburn
 標語,ひょうご,motto; slogan; catchword
 描写,びょうしゃ,depiction; description; portrayal

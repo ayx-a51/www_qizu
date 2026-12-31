@@ -210,7 +210,7 @@ Tatsache; die Tatsache,fact
 Weltraum; der Weltraum,outer space
 Planet; der Planet,planet
 Karriere; die Karriere,career
-Arbeitsplatz; der Arbeitsplatz,workplace
+Arbeitsplatz; der Arbeitsplatz,workplace; job
 Arbeitgeber; der Arbeitgeber,employer
 Arbeitnehmer; der Arbeitnehmer,employee
 Praktikum; das Praktikum,internship
@@ -241,7 +241,7 @@ Vermögen; das Vermögen,fortune; assets
 Ausgabe; die Ausgabe,expense; edition
 Kommunikation; die Kommunikation,communication
 Information; die Information,information
-Auskunft; die Auskunft,information; enquiry
+Auskunft; die Auskunft,information; information desk
 Mitteilung; die Mitteilung,notification
 Hinweis; der Hinweis,hint; notice
 Warnung; die Warnung,warning
@@ -536,7 +536,7 @@ erheblich,considerable
 offensichtlich,obvious
 tatsächlich,actual; real
 ungewöhnlich,unusual
-selbstverständlich,self-evident
+selbstverständlich,of course; self-evident
 verfügbar,available
 vorhanden,present; available
 geeignet,suitable
@@ -572,7 +572,7 @@ sobald,as soon as
 solange,as long as
 indem,by (doing)
 sodass,so that
-einerseits,on one hand
+einerseits,on (the) one hand
 andererseits,on the other hand
 vermutlich,presumably
 angeblich,allegedly
@@ -627,8 +627,8 @@ Sport treiben,to do sport
 Rad fahren,to cycle
 Ski fahren,to ski
 spazieren gehen,to go for a walk
-schief gehen,to go wrong
-kaputt gehen,to break
+schiefgehen,to go wrong
+kaputtgehen,to break
 verloren gehen,to get lost
 Platz nehmen,to take a seat
 ernst nehmen,to take seriously

@@ -37,7 +37,7 @@ ellos,they (masculine)
 ellas,they (feminine)
 mi,my
 tu,your (informal)
-su,his; her; your (polite)
+su,his; her; its; their; your (polite)
 nuestro,our
 este,this
 ese,that
@@ -336,7 +336,7 @@ lavadora; la lavadora,washing machine
 televisión; la televisión,television; TV
 radio; la radio,radio
 teléfono; el teléfono,telephone; phone
-móvil; el móvil,mobile phone; cell phone
+móvil; el móvil,mobile (phone); cell (phone)
 ordenador; el ordenador,computer
 libro; el libro,book
 revista; la revista,magazine
@@ -368,7 +368,7 @@ universidad; la universidad,university
 oficina; la oficina,office
 hotel; el hotel,hotel
 playa; la playa,beach
-piscina; la piscina,swimming pool
+piscina; la piscina,(swimming) pool
 gimnasio; el gimnasio,gym
 estación; la estación,station; season
 aeropuerto; el aeropuerto,airport
@@ -516,7 +516,7 @@ fútbol; el fútbol,soccer; football
 deporte; el deporte,sport
 ser,to be (permanent)
 estar,to be (location or state)
-haber,there is; to have (auxiliary)
+haber,to have (auxiliary); there is (hay)
 tener,to have
 hacer,to do; to make
 ir,to go
@@ -527,7 +527,7 @@ deber,must; to owe
 saber,to know (facts)
 conocer,to know (people or places)
 ver,to see
-mirar,to look at; to watch
+mirar,to look (at); to watch
 oír,to hear
 escuchar,to listen
 hablar,to speak; to talk

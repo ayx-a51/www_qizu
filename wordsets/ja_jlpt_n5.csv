@@ -1,5 +1,5 @@
 Japanese,Kana,English
-ああ,ああ,Ah!; Oh!
+ああ,ああ,Ah; Oh
 会う,あう,to meet; to see
 青,あお,blue
 青い,あおい,blue
@@ -23,17 +23,17 @@ Japanese,Kana,English
 あちら,あちら,that way (polite); over there
 暑い,あつい,hot (in reference to weather); warm
 熱い,あつい,hot (objects)
-厚い,あつい,kind; warm(hearted); thick; deep
+厚い,あつい,thick
 あっち,あっち,over there
 後,あと,afterwards (later); in the future; the rest; since then
 あなた,あなた,you
 兄,あに,(my) older brother (humble)
 姉,あね,(my) older sister (humble)
 アパート,アパート,apartment (abbr.)
-あの,あの,that over there; like that; that way; um...
+あの,あの,that (over there); um
 浴びる,あびる,to bathe; to shower
 危ない,あぶない,dangerous; critical
-甘い,あまい,generous; sweet
+甘い,あまい,sweet; lenient
 余り,あまり,not very; surplus
 雨,あめ,rain
 飴,あめ,(hard) candy
@@ -41,7 +41,7 @@ Japanese,Kana,English
 在る,ある,to be; to have
 有る,ある,to be; to have
 歩く,あるく,to walk
-あれ,あれ,that one (over there)
+あれ,あれ,that (over there); that one (over there)
 いい; よい,いい; よい,good
 いいえ,いいえ,no; not at all
 言う,いう,to say
@@ -49,11 +49,11 @@ Japanese,Kana,English
 いかが,いかが,how; in what way
 行く,いく; ゆく,to go
 いくつ,いくつ,how many; how old
-いくら,いくら,how much; how many
+いくら,いくら,how much
 池,いけ,pond
 医者,いしゃ,doctor; physician
 椅子,いす,chair
-忙しい,いそがしい,busy (people days)
+忙しい,いそがしい,busy (people or days)
 痛い,いたい,hurt; painful; sore
 一,いち,one
 一日,いちにち,one day (duration)
@@ -69,7 +69,7 @@ Japanese,Kana,English
 妹,いもうと,younger sister (humble)
 嫌,いや,disagreeable; detestable; unpleasant
 入口,いりぐち,entrance
-居る,いる,(humble) to be (animate); to exist
+居る,いる,to be (animate); to exist
 要る,いる,to need
 入れる,いれる,to put in
 色,いろ,color
@@ -108,7 +108,7 @@ Japanese,Kana,English
 奥さん,おくさん,(someone else's) wife (hon.)
 お酒,おさけ,sake; alcohol
 お皿,おさら,plate; dish
-伯父; 叔父さん,おじさん,uncle; middle-aged man
+伯父さん; 叔父さん,おじさん,uncle; middle-aged man
 おじいさん,おじいさん,grandfather; male senior citizen
 教える,おしえる,to teach; to inform; to instruct
 押す,おす,to push; to press; to stamp (e.g. a passport)
@@ -136,7 +136,7 @@ Japanese,Kana,English
 面白い,おもしろい,interesting; amusing
 泳ぐ,およぐ,to swim
 降りる,おりる,to get off
-終る,おわる,to finish; to close
+終わる,おわる,to finish; to close
 音楽,おんがく,Music
 女,おんな,woman; female
 女の子,おんなのこ,girl
@@ -151,7 +151,7 @@ Japanese,Kana,English
 返す,かえす,to return something
 帰る,かえる,to go back; to go home; to return
 顔,かお,face (body part)
-かかる,かかる,it takes (amount of time money) (v.i.)
+かかる,かかる,to take (time or money); it takes (time or money)
 鍵,かぎ,a lock; a key
 書く,かく,to write
 学生,がくせい,student
@@ -169,8 +169,8 @@ Japanese,Kana,English
 学校,がっこう,a school
 カップ,カップ,cup
 家庭,かてい,home; family
-角,かど,corner (e.g. desk pavement)
-かばん,かばん,bag; basket
+角,かど,corner (e.g. of a desk or street)
+かばん,かばん,bag; briefcase
 花瓶,かびん,(flower) vase
 かぶる,かぶる,to wear; to put on (e.g. a hat on the head)
 紙,かみ,paper
@@ -179,7 +179,7 @@ Japanese,Kana,English
 辛い,からい,hot and spicy; salty
 体,からだ,body; health
 借りる,かりる,to borrow; to owe
-～がる,～がる,feel
+～がる,～がる,to show signs of (feeling ~); to act as if (feeling ~)
 軽い,かるい,light; non-serious; minor
 カレー,カレー,curry (abbr. for curry and rice)
 カレンダー,カレンダー,calendar
@@ -218,7 +218,7 @@ Japanese,Kana,English
 薬,くすり,medicine
 下さい,ください,(with te-form verb) please do for me
 果物,くだもの,fruit
-口,くち,job opening; mouth
+口,くち,mouth; opening
 靴,くつ,shoes; footwear
 靴下,くつした,socks
 国,くに,country; place of origin
@@ -240,7 +240,7 @@ Japanese,Kana,English
 月曜日,げつようび,Monday
 玄関,げんかん,entrance (to a house or a building)
 元気,げんき,health(y); energetic
-～個,～こ,counter for small items (e.g. fruits cups)
+～個,～こ,counter for small items (e.g. fruits or cups)
 五,ご,five
 ～語,～ご,word; language
 公園,こうえん,a park
@@ -266,7 +266,7 @@ Japanese,Kana,English
 御飯,ごはん,rice (cooked); meal
 コピーする,コピーする,to copy
 困る,こまる,to be bothered; to have difficulty
-これ,これ,this one
+これ,これ,this; this one
 ～ころ; ～ごろ,～ころ; ～ごろ,about; toward; approximately (time)
 今月,こんげつ,this month
 今週,こんしゅう,this week
@@ -276,10 +276,10 @@ Japanese,Kana,English
 ～歳,～さい,~ years old
 財布,さいふ,wallet
 魚,さかな,fish
-先,さき,future; recent; previous
+先,さき,ahead; before; previous; tip
 咲く,さく,to bloom
 作文,さくぶん,essay; composition
-差す,さす,to raise (stretch out) hands; to raise (e.g. umbrella)
+差す,さす,to hold up (an umbrella); to put up (an umbrella)
 ～冊,～さつ,counter for books
 雑誌,ざっし,magazine; journal
 砂糖,さとう,sugar
@@ -312,8 +312,8 @@ Japanese,Kana,English
 写真,しゃしん,a picture; a photograph
 シャツ,シャツ,shirt
 シャワー,シャワー,shower
-十,とお,ten
-～中,～じゅう,during; while
+十,じゅう,ten
+～中,～じゅう,throughout (~); all over (~)
 ～週間,～しゅうかん,~ weeks
 授業,じゅぎょう,a class (of school)
 宿題,しゅくだい,homework
@@ -324,16 +324,16 @@ Japanese,Kana,English
 知る,しる,to know; to understand
 白,しろ,white
 白い,しろい,white
-～人,～じん,counter for people
+～人,～じん,person from (~); nationality (e.g. Japanese)
 新聞,しんぶん,newspaper
 水曜日,すいようび,Wednesday
 吸う,すう,to breathe in; to suck
 スカート,スカート,skirt
 好き,すき,liking; fondness; love
 ～すぎ,～すぎ,past; to exceed; ~ too much
-少ない,すくない,a little; a few
+少ない,すくない,few; little; not many
 すぐに,すぐに,immediately; soon
-少し,すこし,little; few
+少し,すこし,a little; a few
 涼しい,すずしい,cool; refreshing (in reference to weather)
 ～ずつ,～ずつ,at a time
 ストーブ,ストーブ,heater (lit: stove)
@@ -341,7 +341,7 @@ Japanese,Kana,English
 スポーツ,スポーツ,sport(s)
 ズボン,ズボン,trousers
 住む,すむ,to reside; to live in
-する,する,to do; to try; to wear small items (e.g. necktie watch etc.)
+する,する,to do; to wear (small items e.g. a necktie or watch)
 座る,すわる,to sit
 背,せい,(one's) height; stature
 生徒,せいと,student; pupil
@@ -356,24 +356,24 @@ Japanese,Kana,English
 先生,せんせい,teacher; professor; master; doctor
 洗濯,せんたく,washing; laundry
 全部,ぜんぶ,all; entire; whole
-そう; そうです,そう; そうです,yes; appears; to be the case
+そう; そうです,そう; そうです,so; that's right; that is right; yes
 掃除,そうじ (する),cleaning; sweeping
 そうして; そして,そうして; そして,and; like that
-そこ,そこ,that place; there; bottom; sole
-そちら,そちら,over there
-そっち,そっち,over there
+そこ,そこ,there; that place
+そちら,そちら,that way (polite); there (near you)
+そっち,そっち,that way; there (near you)
 外,そと,outside; exterior
 その,その,that
 そば,そば,near; close; beside; Japanese traditional buckwheat noodle
 空,そら,sky
-それ,それ,that one
+それ,それ,that; that one (near you)
 それから,それから,and then; after that
-それでは,それでは,in that situation; well then...
+それでは,それでは,in that situation; well then
 ～台,～だい,counter for vehicles; machines
 大学,だいがく,college; university
 大使館,たいしかん,embassy
 大丈夫,だいじょうぶ,It's ok (all right); No need to worry; Everything is under control
-大好き,だいすき,very like-able; like very much
+大好き,だいすき,(to) like very much; (to) love
 大切,たいせつ,important
 台所,だいどころ,kitchen
 大変,たいへん,very; difficult; hard
@@ -409,18 +409,18 @@ Japanese,Kana,English
 茶碗,ちゃわん,rice bowl
 ～中,～ちゅう,during; while ~ing
 丁度,ちょうど,just; right; exactly
-ちょっと,ちょっと,a little; somewhat; just a little; somewhat
-一日,ついたち,one day; first day of the month
+ちょっと,ちょっと,a little; somewhat; just a little
+一日,ついたち,first day of the month
 使う,つかう,to use
 疲れる,つかれる,to get (become) tired; to become fatigued
 次,つぎ,next
 着く,つく,to arrive at; to reach
 机,つくえ,desk
 作る,つくる,to make; to create
-つける,つける,to turn on (e.g. a light); to take
+つける,つける,to turn on (e.g. a light); to attach
 勤める,つとめる,to work (for)
 つまらない,つまらない,boring; dull; insignificant
-冷たい,つめたい,cold (things people)
+冷たい,つめたい,cold (things or people)
 強い,つよい,strong; powerful
 手,て,hand
 テープ,テープ,tape
@@ -449,7 +449,7 @@ Japanese,Kana,English
 どうぞ,どうぞ,please; kindly; by all means
 動物,どうぶつ,animal
 どうも,どうも,Thank you; somehow; no matter how hard one may try
-十,(〜を) とお,ten (~)
+十,とお,ten things
 遠い,とおい,far (away); distant
 十日,とおか,ten days; tenth day of the month
 ～時,～とき,at the time of ~
@@ -493,7 +493,7 @@ Japanese,Kana,English
 並ぶ,ならぶ,to line up; to stand in a line (v.i.)
 並べる,ならべる,to put (things) side by side; to line up
 なる,なる,to become
-何～,なん～,what sort of ~
+何～,なん～,how many (~); what (~)
 二,に,two
 にぎやか,にぎやか,bustling; busy
 肉,にく,meat
@@ -549,7 +549,7 @@ Japanese,Kana,English
 晴れる,はれる,to be sunny
 半,はん,half (e.g. にじはん | half-past two)
 晩,ばん,evening
-～番,～ばん,~st; ~th best
+～番,～ばん,number (~); ~th (in order)
 パン,パン,bread
 ハンカチ,ハンカチ,handkerchief
 番号,ばんごう,number; series of digits
@@ -586,7 +586,7 @@ Japanese,Kana,English
 二日,ふつか,two days; second day of the month
 太い,ふとい,fat; thick
 冬,ふゆ,winter
-降る,ふる,to precipitate; to fall (e.g. rain snow etc.)
+降る,ふる,to fall (e.g. rain or snow); to precipitate
 古い,ふるい,old (in reference to objects not people); aged; ancient
 ～分,～ふん,~ minutes
 文章,ぶんしょう,sentence; text
@@ -621,9 +621,9 @@ Japanese,Kana,English
 毎晩,まいばん,every night
 前,まえ,before; in front
 ～前,～まえ,in front of ~
-曲る,まがる,to turn; to bend
+曲がる,まがる,to turn; to bend
 まずい,まずい,terrible (in reference to food); unappetizing; unpleasant (taste)
-また,また,and; furthermore
+また,また,again; also; furthermore
 まだ,まだ,yet; still; besides
 町,まち,town; city
 待つ,まつ,to wait
@@ -655,10 +655,10 @@ Japanese,Kana,English
 村,むら,village
 目,め,eye(s)
 メートル,メートル,meter
-眼鏡,めがね,eye glasses
+眼鏡,めがね,glasses; eyeglasses
 もう,もう,already; again; more
 木曜日,もくようび,Thursday
-もしもし,もしもし,Hello? (used on the phone)
+もしもし,もしもし,hello (used on the phone)
 持つ,もつ,to hold; to carry; to possess
 もっと,もっと,more
 物,もの,thing (concrete object)
@@ -673,7 +673,7 @@ Japanese,Kana,English
 休む,やすむ,to rest; to have a break; to get time off
 八つ,やっつ,eight things
 山,やま,mountain
-やる,やる,to do; to give (to pets parents siblings etc.)
+やる,やる,to do; to give (to pets or younger people)
 夕方,ゆうがた,late afternoon (typically just before dinner time); evening
 夕飯,ゆうはん,dinner; supper; evening meal
 郵便局,ゆうびんきょく,post office
