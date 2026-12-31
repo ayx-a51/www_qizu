@@ -45,7 +45,7 @@
     .vars .k{display:block;color:var(--ink-variant);font-size:.875rem}
     .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
     .pair div{border-radius:var(--r-chip);padding:.55em .85em;line-height:1.45;font-size:.95rem}
-    .pair span{display:block;font-size:.75rem;font-weight:700}
+    .pair div>span{display:block;font-size:.75rem;font-weight:700}
     .pair .bad{background:#FFD9E2;color:#3F0021}
     .pair .good{background:var(--mint-container);color:#053B2C}
     .card .ex{color:var(--ink);margin-top:.8em;max-width:none}
@@ -73,12 +73,13 @@
     <p class="updated">Checked on 1 January 2027</p>
     <p class="intro"><span lang="ko">배</span> is your stomach. It’s also a boat, and a pear. If
     your word list gives only one of the three, the next sentence makes no sense. Here
-    are 20 beginner words like that, with a short sentence for every meaning.</p>
+    are 20 beginner words like that, with a short sentence for each meaning shown. The
+    dictionary has more for some of them.</p>
   </div>
 
   <section class="card">
     <h2>Nouns, numbers and small words</h2>
-    <p>Listen to the verb or the number next to it. It nearly always settles the question.</p>
+    <p>Look at the word next to it: a verb, a number or a noun. It usually shows which one is meant.</p>
     <ul class="words">
       <li>
         <h3 class="w" lang="ko">배</h3>
@@ -127,6 +128,7 @@
           <div class="vars">
             <div><span class="m">words, what somebody says</span><span class="s" lang="ko">그 말이 맞아요.</span>That’s right.</div>
             <div><span class="m">horse</span><span class="s" lang="ko">말을 타요.</span>I ride a horse.</div>
+            <div><span class="m">end (of a month, a year)</span><span class="s" lang="ko">다음 달 말에 가요.</span>I’m going at the end of next month.</div>
           </div>
           <p class="why"><span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EB%A7%90" aria-label="말 in the dictionary">dictionary</a>)</span></p>
         </div>
@@ -148,7 +150,7 @@
             <div><span class="m">apple</span><span class="s" lang="ko">사과 두 개 주세요.</span>Two apples, please.</div>
             <div><span class="m">apology</span><span class="s" lang="ko">친구에게 사과했어요.</span>I apologised to my friend.</div>
           </div>
-          <p class="why">With <span lang="ko">하다</span> it’s always the apology. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%82%AC%EA%B3%BC" aria-label="사과 in the dictionary">dictionary</a>)</span></p>
+          <p class="why">The verb <span lang="ko">사과하다</span> is always “to apologise”. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%82%AC%EA%B3%BC" aria-label="사과 in the dictionary">dictionary</a>)</span></p>
         </div>
       </li>
       <li>
@@ -159,7 +161,7 @@
             <div><span class="m">this</span><span class="s" lang="ko">이 책이 좋아요.</span>I like this book.</div>
             <div><span class="m">two</span><span class="s" lang="ko">불고기 이 인분 주세요.</span>Two portions of bulgogi, please.</div>
           </div>
-          <p class="why"><span lang="ko">이</span> is the Sino-Korean two. For two people or two things it’s <span lang="ko">두</span>: <span lang="ko">두 개</span>. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%9D%B4" aria-label="이 in the dictionary">dictionary</a>)</span></p>
+          <p class="why"><span lang="ko">이</span> is the Sino-Korean two, used with <span lang="ko">인분</span> (portions). With <span lang="ko">개</span> (things) and <span lang="ko">명</span> (people) it’s <span lang="ko">두</span>: <span lang="ko">두 개</span>, <span lang="ko">두 명</span>. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%9D%B4" aria-label="이 in the dictionary">dictionary</a>)</span></p>
         </div>
       </li>
       <li>
@@ -167,7 +169,8 @@
         <div>
           <div class="vars">
             <div><span class="m">work</span><span class="s" lang="ko">일이 많아요.</span>I have a lot of work.</div>
-            <div><span class="m">one; day of the month</span><span class="s" lang="ko">오늘은 일월 일일이에요.</span>Today is 1 January.</div>
+            <div><span class="m">one</span><span class="s" lang="ko">일 번 버스를 타세요.</span>Take bus number 1.</div>
+            <div><span class="m">day of the month</span><span class="s" lang="ko">오늘은 일월 일일이에요.</span>Today is 1 January.</div>
           </div>
           <p class="why"><span lang="ko">일월</span> is month one, <span lang="ko">일일</span> is day one. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%9D%BC" aria-label="일 in the dictionary">dictionary</a>)</span></p>
         </div>
@@ -197,10 +200,10 @@
         <div>
           <div class="vars">
             <div><span class="m">o’clock</span><span class="s" lang="ko">지금 몇 시예요?</span>What time is it?</div>
-            <div><span class="m">city</span><span class="s" lang="ko">서울시</span>the city of Seoul</div>
+            <div><span class="m">city</span><span class="s" lang="ko">수원시에 살아요.</span>I live in the city of Suwon.</div>
             <div><span class="m">poem</span><span class="s" lang="ko">시를 읽어요.</span>I read a poem.</div>
           </div>
-          <p class="why"><span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%8B%9C" aria-label="시 in the dictionary">dictionary</a>)</span></p>
+          <p class="why">As “city”, <span lang="ko">시</span> follows a name. The everyday word for a city is <span lang="ko">도시</span>. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%8B%9C" aria-label="시 in the dictionary">dictionary</a>)</span></p>
         </div>
       </li>
       <li>
@@ -226,7 +229,7 @@
           <div class="vars">
             <div><span class="m">to write</span><span class="s" lang="ko">편지를 써요.</span>I write a letter.</div>
             <div><span class="m">to use</span><span class="s" lang="ko">컴퓨터를 써요.</span>I use a computer.</div>
-            <div><span class="m">to wear (on the head, glasses)</span><span class="s" lang="ko">모자를 써요.</span>I wear a hat.</div>
+            <div><span class="m">to wear (a hat, glasses)</span><span class="s" lang="ko">모자를 써요.</span>I wear a hat.</div>
             <div><span class="m">to be bitter</span><span class="s" lang="ko">약이 써요.</span>The medicine is bitter.</div>
           </div>
           <p class="why"><span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%93%B0%EB%8B%A4" aria-label="쓰다 in the dictionary">dictionary</a>)</span></p>
@@ -258,7 +261,7 @@
         <div>
           <div class="vars">
             <div><span class="m">to write down</span><span class="s" lang="ko">이름을 적어 주세요.</span>Please write down your name.</div>
-            <div><span class="m">to be few</span><span class="s" lang="ko">사람이 적어요.</span>There are few people.</div>
+            <div><span class="m">to be few, to be little</span><span class="s" lang="ko">양이 적어요.</span>The portion is small.</div>
           </div>
           <p class="why"><span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EC%A0%81%EB%8B%A4" aria-label="적다 in the dictionary">dictionary</a>)</span></p>
         </div>
@@ -289,8 +292,9 @@
           <div class="vars">
             <div><span class="m">to ask</span><span class="s" lang="ko">길을 물어요.</span>I ask the way.</div>
             <div><span class="m">to bury</span><span class="s" lang="ko">땅에 묻어요.</span>I bury it in the ground.</div>
+            <div><span class="m">to get on, to stain</span><span class="s" lang="ko">옷에 커피가 묻었어요.</span>There’s coffee on my clothes.</div>
           </div>
-          <p class="why">This is the one that differs: <span lang="ko">물어요</span> is “ask”, <span lang="ko">묻어요</span> is “bury”. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EB%AC%BB%EB%8B%A4" aria-label="묻다 in the dictionary">dictionary</a>)</span></p>
+          <p class="why">This is the one that differs: <span lang="ko">물어요</span> is “ask”. <span lang="ko">묻어요</span> is “bury” or “get on”. <span class="src">(<a href="https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&amp;nationCode=6&amp;mainSearchWord=%EB%AC%BB%EB%8B%A4" aria-label="묻다 in the dictionary">dictionary</a>)</span></p>
         </div>
       </li>
     </ul>
@@ -302,7 +306,7 @@
     beginner list, with one card per spelling. Some cards have every meaning on this page, such as
     <span lang="ko">배</span> and <span lang="ko">눈</span>. These 11 don’t yet:</p>
     <ul>
-      <li><strong lang="ko">말</strong> is missing “horse”.</li>
+      <li><strong lang="ko">말</strong> is missing “horse” and “end (of a month, a year)”.</li>
       <li><strong lang="ko">밤</strong> is missing “chestnut”.</li>
       <li><strong lang="ko">사과</strong> is missing “apology”.</li>
       <li><strong lang="ko">시</strong> is missing “poem”.</li>
@@ -312,10 +316,10 @@
       <li><strong lang="ko">싸다</strong> is missing “to wrap, to pack”.</li>
       <li><strong lang="ko">부르다</strong> is missing “to be full”.</li>
       <li><strong lang="ko">짜다</strong> is missing “to squeeze”.</li>
-      <li><strong lang="ko">묻다</strong> is missing “to bury”.</li>
+      <li><strong lang="ko">묻다</strong> is missing “to bury” and “to get on, to stain”.</li>
     </ul>
     <p>So if you type “apology” for <span lang="ko">사과</span> today, the app marks it wrong. One
-    tap on <em>Count as correct</em> changes that.</p>
+    tap on <em>Count as correct</em> then counts your answer after all.</p>
     <div class="note">
       <p><strong>Who checked this:</strong> this page was written with the help of AI and
       compared with the sources below. No Korean teacher has checked it. If something is
@@ -338,7 +342,7 @@
     <ul class="src">
       <li>Meanings: the <a href="https://krdict.korean.go.kr/eng">Korean-English Learners’ Dictionary</a> of the National
         Institute of Korean Language (CC BY-SA). It lists each of these as separate entries, and marks
-        nearly all of them as beginner words. Chestnut, apology, to squeeze and to bury are one level up.
+        nearly all of them as beginner words. Chestnut, apology, to squeeze, to bury and to stain are one level up.
         We shortened its entries.</li>
       <li>The word list: the same institute’s vocabulary list for learners of 2003 (KOGL type 1) and the
         TOPIK vocabulary list of 2015, through
